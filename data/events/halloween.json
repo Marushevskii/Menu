@@ -1,6 +1,6 @@
 {
   "code": "halloween",
-  "enabled": true,
+  "enabled": false,
   "dateFrom": "",
   "dateTo": "",
   "emoji": "🎃",
