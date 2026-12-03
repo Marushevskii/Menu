@@ -39,15 +39,15 @@
           },
           "desc": {
             "ru": "Водка, джин, ром, текила, апельсиновый ликёр, лимон, Coca-Cola.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Vodka, gin, rum, tequila, orange liqueur, lemon, Coca-Cola.",
+            "ka": "არაყი, ჯინი, რომი, ტეკილა, ფორთოხლის ლიქიორი, ლიმონი, Coca-Cola.",
+            "tr": "Votka, cin, rom, tekila, portakal likörü, limon, Coca-Cola."
           },
           "tagline": {
             "ru": "Крепкий классический коктейль с насыщенным цитрусовым вкусом и мягкой сладостью колы.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A strong classic cocktail with a rich citrus flavour and the soft sweetness of cola.",
+            "ka": "მაგარი კლასიკური კოქტეილი ციტრუსის მდიდარი გემოთი და კოლას რბილი სიტკბოთი.",
+            "tr": "Yoğun narenciye tadı ve kolanın yumuşak tatlılığıyla sert bir klasik kokteyl."
           },
           "price": 25,
           "priceFrom": false,
@@ -67,15 +67,15 @@
           },
           "desc": {
             "ru": "Джин, тоник, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, tonic, lemon.",
+            "ka": "ჯინი, ტონიკი, ლიმონი.",
+            "tr": "Cin, tonik, limon."
           },
           "tagline": {
             "ru": "Освежающая классика с можжевеловыми нотами и приятной горчинкой тоника.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A refreshing classic with juniper notes and the pleasant bitterness of tonic.",
+            "ka": "გამაგრილებელი კლასიკა ღვიის ნოტებით და ტონიკის სასიამოვნო სიმწარით.",
+            "tr": "Ardıç notaları ve toniğin hoş acılığıyla ferahlatıcı bir klasik."
           },
           "price": 22,
           "priceFrom": false,
@@ -95,15 +95,15 @@
           },
           "desc": {
             "ru": "Золотой ром, Coca-Cola, лимон, лайм.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Golden rum, Coca-Cola, lemon, lime.",
+            "ka": "ოქროსფერი რომი, Coca-Cola, ლიმონი, ლაიმი.",
+            "tr": "Altın rom, Coca-Cola, limon, misket limonu."
           },
           "tagline": {
             "ru": "Сочетание мягкого золотого рома, сладости колы и цитрусовой свежести.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Smooth golden rum combined with the sweetness of cola and citrus freshness.",
+            "ka": "ოქროსფერი რომის სირბილე კოლას სიტკბოსა და ციტრუსის სიახლესთან ერთად.",
+            "tr": "Yumuşak altın rom, kolanın tatlılığı ve narenciye tazeliğinin uyumu."
           },
           "price": 22,
           "priceFrom": false,
@@ -123,15 +123,15 @@
           },
           "desc": {
             "ru": "Текила, апельсиновый ликёр, лимон, соль.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Tequila, orange liqueur, lemon, salt.",
+            "ka": "ტეკილა, ფორთოხლის ლიქიორი, ლიმონი, მარილი.",
+            "tr": "Tekila, portakal likörü, limon, tuz."
           },
           "tagline": {
             "ru": "Яркий цитрусовый коктейль с выразительной кислинкой и солёным акцентом.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A bright citrus cocktail with a distinct tartness and a salty accent.",
+            "ka": "ნათელი ციტრუსის კოქტეილი გამოკვეთილი სიმჟავით და მარილიანი აქცენტით.",
+            "tr": "Belirgin ekşiliği ve tuzlu dokunuşuyla canlı narenciyeli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -151,15 +151,15 @@
           },
           "desc": {
             "ru": "Джин, Campari, Martini Rosso.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, Campari, Martini Rosso.",
+            "ka": "ჯინი, Campari, Martini Rosso.",
+            "tr": "Cin, Campari, Martini Rosso."
           },
           "tagline": {
             "ru": "Крепкий коктейль с благородной горечью, травяными нотами и ароматом апельсина.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A strong cocktail with a noble bitterness, herbal notes and an orange aroma.",
+            "ka": "მაგარი კოქტეილი კეთილშობილი სიმწარით, ბალახოვანი ნოტებით და ფორთოხლის არომატით.",
+            "tr": "Asil acılığı, bitkisel notaları ve portakal aromasıyla sert bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -179,15 +179,15 @@
           },
           "desc": {
             "ru": "Водка, маракуйя, апельсиновый ликёр, ваниль, Prosecco.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Vodka, passion fruit, orange liqueur, vanilla, Prosecco.",
+            "ka": "არაყი, მარაკუია, ფორთოხლის ლიქიორი, ვანილი, Prosecco.",
+            "tr": "Votka, çarkıfelek meyvesi, portakal likörü, vanilya, Prosecco."
           },
           "tagline": {
             "ru": "Яркий тропический коктейль с насыщенным вкусом маракуйи, нежной ванилью и воздушной пенкой. Игристое подаётся отдельно.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A bright tropical cocktail with rich passion fruit, soft vanilla and an airy foam. The sparkling wine is served separately.",
+            "ka": "ნათელი ტროპიკული კოქტეილი მარაკუიას მდიდარი გემოთი, ნაზი ვანილით და ჰაეროვანი ქაფით. ცქრიალა ღვინო ცალკე მიეწოდება.",
+            "tr": "Yoğun çarkıfelek tadı, yumuşak vanilya ve hafif köpükle canlı tropikal bir kokteyl. Köpüklü şarap ayrıca servis edilir."
           },
           "price": 22,
           "priceFrom": false,
@@ -207,15 +207,15 @@
           },
           "desc": {
             "ru": "Водка, апельсиновый ликёр, клюква, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Vodka, orange liqueur, cranberry, lemon.",
+            "ka": "არაყი, ფორთოხლის ლიქიორი, შტოში, ლიმონი.",
+            "tr": "Votka, portakal likörü, kızılcık, limon."
           },
           "tagline": {
             "ru": "Элегантный кисло-сладкий коктейль с выразительным ягодным вкусом и цитрусовой свежестью.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "An elegant sweet-and-sour cocktail with an expressive berry flavour and citrus freshness.",
+            "ka": "ელეგანტური მჟავე-ტკბილი კოქტეილი კენკრის გამომსახველი გემოთი და ციტრუსის სიახლით.",
+            "tr": "Belirgin meyve tadı ve narenciye tazeliğiyle zarif, ekşi-tatlı bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -235,15 +235,15 @@
           },
           "desc": {
             "ru": "Jägermeister, энергетический напиток.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Jägermeister, energy drink.",
+            "ka": "Jägermeister, ენერგეტიკული სასმელი.",
+            "tr": "Jägermeister, enerji içeceği."
           },
           "tagline": {
             "ru": "Насыщенный травяной вкус в сочетании с освежающим энергетиком и необычной интерактивной подачей.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A rich herbal flavour combined with a refreshing energy drink and an unusual interactive serve.",
+            "ka": "მდიდარი ბალახოვანი გემო გამაგრილებელ ენერგეტიკულ სასმელთან ერთად და უჩვეულო ინტერაქტიული მიწოდებით.",
+            "tr": "Ferahlatıcı enerji içeceğiyle birleşen yoğun bitkisel tat ve sıra dışı, etkileşimli bir sunum."
           },
           "price": 22,
           "priceFrom": false,
@@ -284,15 +284,15 @@
           },
           "desc": {
             "ru": "Белый ром, каркаде, малина, лимон, содовая.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "White rum, hibiscus, raspberry, lemon, soda.",
+            "ka": "თეთრი რომი, ჰიბისკუსი, ჟოლო, ლიმონი, სოდა.",
+            "tr": "Beyaz rom, hibiskus, ahududu, limon, soda."
           },
           "tagline": {
             "ru": "Освежающий ягодный коктейль с насыщенным вкусом малины, цветочной кислинкой гибискуса и мягкой сладостью.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A refreshing berry cocktail with rich raspberry flavour, the floral tartness of hibiscus and gentle sweetness.",
+            "ka": "გამაგრილებელი კენკროვანი კოქტეილი ჟოლოს მდიდარი გემოთი, ჰიბისკუსის ყვავილოვანი სიმჟავით და რბილი სიტკბოთი.",
+            "tr": "Yoğun ahududu tadı, hibiskusun çiçeksi ekşiliği ve hafif tatlılığıyla ferahlatıcı bir meyveli kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -316,15 +316,15 @@
           },
           "desc": {
             "ru": "Виски, вишня, миндаль, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Whisky, cherry, almond, lemon.",
+            "ka": "ვისკი, ალუბალი, ნუში, ლიმონი.",
+            "tr": "Viski, vişne, badem, limon."
           },
           "tagline": {
             "ru": "Насыщенный вишнёвый вкус с нежной ореховой сладостью, цитрусовой кислинкой и воздушной пенкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A rich cherry flavour with delicate nutty sweetness, citrus tartness and an airy foam.",
+            "ka": "ალუბლის მდიდარი გემო ნაზი თხილისებრი სიტკბოთი, ციტრუსის სიმჟავით და ჰაეროვანი ქაფით.",
+            "tr": "İnce kuruyemiş tatlılığı, narenciye ekşiliği ve hafif köpükle yoğun vişne tadı."
           },
           "price": 22,
           "priceFrom": false,
@@ -348,15 +348,15 @@
           },
           "desc": {
             "ru": "Текила, грейпфрут, личи, лимон, содовая.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Tequila, grapefruit, lychee, lemon, soda.",
+            "ka": "ტეკილა, გრეიპფრუტი, ლიჩი, ლიმონი, სოდა.",
+            "tr": "Tekila, greyfurt, liçi, limon, soda."
           },
           "tagline": {
             "ru": "Яркое сочетание грейпфрутовой горчинки, нежной сладости личи и цитрусовой свежести.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A bright mix of grapefruit bitterness, the gentle sweetness of lychee and citrus freshness.",
+            "ka": "გრეიპფრუტის სიმწარის, ლიჩის ნაზი სიტკბოს და ციტრუსის სიახლის ნათელი შეხამება.",
+            "tr": "Greyfurt acılığı, liçinin yumuşak tatlılığı ve narenciye tazeliğinin canlı birleşimi."
           },
           "price": 22,
           "priceFrom": false,
@@ -380,15 +380,15 @@
           },
           "desc": {
             "ru": "Лимончелло, золотой ром, миндаль, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Limoncello, golden rum, almond, lemon.",
+            "ka": "ლიმონჩელო, ოქროსფერი რომი, ნუში, ლიმონი.",
+            "tr": "Limoncello, altın rom, badem, limon."
           },
           "tagline": {
             "ru": "Цитрусовый коктейль с мягкой миндальной сладостью и тёплыми нотами золотого рома.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A citrus cocktail with soft almond sweetness and warm notes of golden rum.",
+            "ka": "ციტრუსის კოქტეილი ნუშის რბილი სიტკბოთი და ოქროსფერი რომის თბილი ნოტებით.",
+            "tr": "Yumuşak badem tatlılığı ve altın romun sıcak notalarıyla narenciyeli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -412,15 +412,15 @@
           },
           "desc": {
             "ru": "Золотой ром, апельсиновый ликёр, ананас, маракуйя, содовая.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Golden rum, orange liqueur, pineapple, passion fruit, soda.",
+            "ka": "ოქროსფერი რომი, ფორთოხლის ლიქიორი, ანანასი, მარაკუია, სოდა.",
+            "tr": "Altın rom, portakal likörü, ananas, çarkıfelek meyvesi, soda."
           },
           "tagline": {
             "ru": "Лёгкий тропический коктейль с сочным ананасом, яркой маракуйей и приятной фруктовой кислинкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A light tropical cocktail with juicy pineapple, vivid passion fruit and pleasant fruity tartness.",
+            "ka": "მსუბუქი ტროპიკული კოქტეილი წვნიანი ანანასით, ნათელი მარაკუიათი და სასიამოვნო ხილის სიმჟავით.",
+            "tr": "Sulu ananas, canlı çarkıfelek meyvesi ve hoş meyvemsi ekşilikle hafif tropikal bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -444,15 +444,15 @@
           },
           "desc": {
             "ru": "Джин, груша, киви, лимон, тоник.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, pear, kiwi, lemon, tonic.",
+            "ka": "ჯინი, მსხალი, კივი, ლიმონი, ტონიკი.",
+            "tr": "Cin, armut, kivi, limon, tonik."
           },
           "tagline": {
             "ru": "Освежающий фруктовый коктейль с балансом сочной сладости и благородной горечи тоника.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A refreshing fruity cocktail balancing juicy sweetness with the fine bitterness of tonic.",
+            "ka": "გამაგრილებელი ხილის კოქტეილი წვნიანი სიტკბოს და ტონიკის კეთილშობილი სიმწარის ბალანსით.",
+            "tr": "Sulu tatlılık ile toniğin asil acılığını dengeleyen ferahlatıcı meyveli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -476,15 +476,15 @@
           },
           "desc": {
             "ru": "Виски, кленовый сироп, лимон, корица.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Whisky, maple syrup, lemon, cinnamon.",
+            "ka": "ვისკი, ნეკერჩხლის სიროფი, ლიმონი, დარიჩინი.",
+            "tr": "Viski, akçaağaç şurubu, limon, tarçın."
           },
           "tagline": {
             "ru": "Крепкий дымный коктейль с мягкой кленовой сладостью, пряным ароматом и насыщенным послевкусием.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A strong smoky cocktail with soft maple sweetness, a spicy aroma and a rich finish.",
+            "ka": "მაგარი შებოლილი კოქტეილი ნეკერჩხლის რბილი სიტკბოთი, სანელებლების არომატით და მდიდარი შემდგომი გემოთი.",
+            "tr": "Yumuşak akçaağaç tatlılığı, baharatlı aroması ve yoğun bitişiyle sert, isli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -508,15 +508,15 @@
           },
           "desc": {
             "ru": "Джин, бузина, Blue Curaçao, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, elderflower, Blue Curaçao, lemon.",
+            "ka": "ჯინი, დიდგულა, Blue Curaçao, ლიმონი.",
+            "tr": "Cin, mürver çiçeği, Blue Curaçao, limon."
           },
           "tagline": {
             "ru": "Нежный цветочно-цитрусовый коктейль с нотами бузины, апельсинового ликёра и воздушной пенкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A delicate floral-citrus cocktail with notes of elderflower, orange liqueur and an airy foam.",
+            "ka": "ნაზი ყვავილოვან-ციტრუსოვანი კოქტეილი დიდგულას და ფორთოხლის ლიქიორის ნოტებით და ჰაეროვანი ქაფით.",
+            "tr": "Mürver çiçeği ve portakal likörü notaları ile hafif köpüklü, zarif çiçeksi-narenciyeli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -540,15 +540,15 @@
           },
           "desc": {
             "ru": "Джин, зелёное яблоко, киви, базилик, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, green apple, kiwi, basil, lemon.",
+            "ka": "ჯინი, მწვანე ვაშლი, კივი, რეჰანი, ლიმონი.",
+            "tr": "Cin, yeşil elma, kivi, fesleğen, limon."
           },
           "tagline": {
             "ru": "Сочный яблочный вкус с освежающими нотами киви и ароматного базилика.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A juicy apple flavour with refreshing notes of kiwi and fragrant basil.",
+            "ka": "ვაშლის წვნიანი გემო კივის და არომატული რეჰნის გამაგრილებელი ნოტებით.",
+            "tr": "Kivinin ve mis kokulu fesleğenin ferahlatıcı notalarıyla sulu elma tadı."
           },
           "price": 22,
           "priceFrom": false,
@@ -572,15 +572,15 @@
           },
           "desc": {
             "ru": "Джин, апельсиновый ликёр, ежевика, фиалка, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, orange liqueur, blackberry, violet, lemon.",
+            "ka": "ჯინი, ფორთოხლის ლიქიორი, მაყვალი, ია, ლიმონი.",
+            "tr": "Cin, portakal likörü, böğürtlen, menekşe, limon."
           },
           "tagline": {
             "ru": "Выразительный ягодно-цветочный коктейль с насыщенной ежевикой и тонким ароматом фиалки.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "An expressive berry-floral cocktail with rich blackberry and a subtle violet aroma.",
+            "ka": "გამომსახველი კენკროვან-ყვავილოვანი კოქტეილი მაყვლის მდიდარი გემოთი და იის ნატიფი არომატით.",
+            "tr": "Yoğun böğürtlen ve ince menekşe aromasıyla etkileyici meyveli-çiçeksi bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -604,15 +604,15 @@
           },
           "desc": {
             "ru": "Золотой ром, манго, апельсиновый ликёр, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Golden rum, mango, orange liqueur, lemon.",
+            "ka": "ოქროსფერი რომი, მანგო, ფორთოხლის ლიქიორი, ლიმონი.",
+            "tr": "Altın rom, mango, portakal likörü, limon."
           },
           "tagline": {
             "ru": "Муссовый коктейль с ярким вкусом спелого манго и нежной текстурой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A mousse-like cocktail with the bright taste of ripe mango and a silky texture.",
+            "ka": "მუსისებრი კოქტეილი მწიფე მანგოს ნათელი გემოთი და ნაზი ტექსტურით.",
+            "tr": "Olgun mangonun canlı tadı ve yumuşak dokusuyla köpüksü bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -636,15 +636,15 @@
           },
           "desc": {
             "ru": "Jägermeister, тёмный ром, пряный сироп, лимон, корица.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Jägermeister, dark rum, spiced syrup, lemon, cinnamon.",
+            "ka": "Jägermeister, მუქი რომი, სანელებლიანი სიროფი, ლიმონი, დარიჩინი.",
+            "tr": "Jägermeister, koyu rom, baharatlı şurup, limon, tarçın."
           },
           "tagline": {
             "ru": "Насыщенный пряно-травяной коктейль с глубиной тёмного рома, ароматом корицы и воздушной пенкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A rich spicy-herbal cocktail with the depth of dark rum, a cinnamon aroma and an airy foam.",
+            "ka": "მდიდარი სანელებლოვან-ბალახოვანი კოქტეილი მუქი რომის სიღრმით, დარიჩინის არომატით და ჰაეროვანი ქაფით.",
+            "tr": "Koyu romun derinliği, tarçın aroması ve hafif köpüğüyle yoğun baharatlı-bitkisel bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -668,15 +668,15 @@
           },
           "desc": {
             "ru": "Джин, гранат, малина, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, pomegranate, raspberry, lemon.",
+            "ka": "ჯინი, ბროწეული, ჟოლო, ლიმონი.",
+            "tr": "Cin, nar, ahududu, limon."
           },
           "tagline": {
             "ru": "Элегантный ягодный коктейль с насыщенным гранатом, спелой малиной и нежной пенкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "An elegant berry cocktail with rich pomegranate, ripe raspberry and a delicate foam.",
+            "ka": "ელეგანტური კენკროვანი კოქტეილი ბროწეულის მდიდარი გემოთი, მწიფე ჟოლოთი და ნაზი ქაფით.",
+            "tr": "Yoğun nar, olgun ahududu ve hafif köpükle zarif meyveli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -700,15 +700,15 @@
           },
           "desc": {
             "ru": "Джин, Aperol, личи, алоэ вера, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, Aperol, lychee, aloe vera, lemon.",
+            "ka": "ჯინი, Aperol, ლიჩი, ალოე ვერა, ლიმონი.",
+            "tr": "Cin, Aperol, liçi, aloe vera, limon."
           },
           "tagline": {
             "ru": "Нежный фруктово-цветочный коктейль со свежестью алоэ, сладостью личи, лёгкой горчинкой и мерцающими частицами.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A delicate fruity-floral cocktail with the freshness of aloe, the sweetness of lychee, a light bitterness and shimmering particles.",
+            "ka": "ნაზი ხილოვან-ყვავილოვანი კოქტეილი ალოეს სიახლით, ლიჩის სიტკბოთი, მსუბუქი სიმწარით და მოციმციმე ნაწილაკებით.",
+            "tr": "Aloe tazeliği, liçi tatlılığı, hafif acılık ve ışıltılı parçacıklarla zarif meyveli-çiçeksi bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -732,15 +732,15 @@
           },
           "desc": {
             "ru": "Белый ром, ананас, кокос, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "White rum, pineapple, coconut, lemon.",
+            "ka": "თეთრი რომი, ანანასი, ქოქოსი, ლიმონი.",
+            "tr": "Beyaz rom, ananas, hindistan cevizi, limon."
           },
           "tagline": {
             "ru": "Нежный тропический коктейль с насыщенным кокосовым вкусом, сочным ананасом и лёгкой цитрусовой кислинкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A smooth tropical cocktail with rich coconut, juicy pineapple and a light citrus tartness.",
+            "ka": "ნაზი ტროპიკული კოქტეილი ქოქოსის მდიდარი გემოთი, წვნიანი ანანასით და ციტრუსის მსუბუქი სიმჟავით.",
+            "tr": "Yoğun hindistan cevizi tadı, sulu ananas ve hafif narenciye ekşiliğiyle yumuşak tropikal bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -764,15 +764,15 @@
           },
           "desc": {
             "ru": "Виски, Campari, клюква, гранат, апельсиновый ликёр, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Whisky, Campari, cranberry, pomegranate, orange liqueur, lemon.",
+            "ka": "ვისკი, Campari, შტოში, ბროწეული, ფორთოხლის ლიქიორი, ლიმონი.",
+            "tr": "Viski, Campari, kızılcık, nar, portakal likörü, limon."
           },
           "tagline": {
             "ru": "Насыщенный ягодный коктейль с яркой кислинкой клюквы, благородной горчинкой Campari и нежной воздушной пенкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A rich berry cocktail with the bright tartness of cranberry, the fine bitterness of Campari and a soft airy foam.",
+            "ka": "მდიდარი კენკროვანი კოქტეილი შტოშის ნათელი სიმჟავით, Campari-ს კეთილშობილი სიმწარით და ნაზი ჰაეროვანი ქაფით.",
+            "tr": "Kızılcığın canlı ekşiliği, Campari'nin asil acılığı ve hafif köpüğüyle yoğun meyveli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -796,15 +796,15 @@
           },
           "desc": {
             "ru": "Джин, клубника, роза, игристое брют, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Gin, strawberry, rose, brut sparkling wine, lemon.",
+            "ka": "ჯინი, მარწყვი, ვარდი, ცქრიალა ბრუტი, ლიმონი.",
+            "tr": "Cin, çilek, gül, brut köpüklü şarap, limon."
           },
           "tagline": {
             "ru": "Лёгкий ягодно-цветочный коктейль с насыщенным вкусом клубники, нежным ароматом розы и игристой свежестью.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A light berry-floral cocktail with rich strawberry, a delicate rose aroma and sparkling freshness.",
+            "ka": "მსუბუქი კენკროვან-ყვავილოვანი კოქტეილი მარწყვის მდიდარი გემოთი, ვარდის ნაზი არომატით და ცქრიალა სიახლით.",
+            "tr": "Yoğun çilek tadı, zarif gül aroması ve köpüklü tazelikle hafif meyveli-çiçeksi bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -834,15 +834,15 @@
           },
           "desc": {
             "ru": "Личи, апельсиновый ликёр, игристое брют, лимон.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Lychee, orange liqueur, brut sparkling wine, lemon.",
+            "ka": "ლიჩი, ფორთოხლის ლიქიორი, ცქრიალა ბრუტი, ლიმონი.",
+            "tr": "Liçi, portakal likörü, brut köpüklü şarap, limon."
           },
           "tagline": {
             "ru": "Нежный цветочно-фруктовый коктейль с выразительным вкусом личи и освежающими игристыми нотами.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A delicate floral-fruity cocktail with an expressive lychee flavour and refreshing sparkling notes.",
+            "ka": "ნაზი ყვავილოვან-ხილოვანი კოქტეილი ლიჩის გამომსახველი გემოთი და გამაგრილებელი ცქრიალა ნოტებით.",
+            "tr": "Belirgin liçi tadı ve ferahlatıcı köpüklü notalarla zarif çiçeksi-meyveli bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -866,15 +866,15 @@
           },
           "desc": {
             "ru": "Лимончелло, Prosecco, лимон, содовая.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Limoncello, Prosecco, lemon, soda.",
+            "ka": "ლიმონჩელო, Prosecco, ლიმონი, სოდა.",
+            "tr": "Limoncello, Prosecco, limon, soda."
           },
           "tagline": {
             "ru": "Лёгкий игристый коктейль с ярким лимонным вкусом и приятной цитрусовой кислинкой.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A light sparkling cocktail with a bright lemon flavour and pleasant citrus tartness.",
+            "ka": "მსუბუქი ცქრიალა კოქტეილი ლიმონის ნათელი გემოთი და სასიამოვნო ციტრუსის სიმჟავით.",
+            "tr": "Canlı limon tadı ve hoş narenciye ekşiliğiyle hafif köpüklü bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -894,15 +894,15 @@
           },
           "desc": {
             "ru": "Aperol, Prosecco, апельсин, содовая.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "Aperol, Prosecco, orange, soda.",
+            "ka": "Aperol, Prosecco, ფორთოხალი, სოდა.",
+            "tr": "Aperol, Prosecco, portakal, soda."
           },
           "tagline": {
             "ru": "Освежающий игристый коктейль с сочными апельсиновыми нотами и характерной горчинкой Aperol.",
-            "en": "",
-            "ka": "",
-            "tr": ""
+            "en": "A refreshing sparkling cocktail with juicy orange notes and Aperol's signature bitterness.",
+            "ka": "გამაგრილებელი ცქრიალა კოქტეილი ფორთოხლის წვნიანი ნოტებით და Aperol-ის დამახასიათებელი სიმწარით.",
+            "tr": "Sulu portakal notaları ve Aperol'ün kendine özgü acılığıyla ferahlatıcı köpüklü bir kokteyl."
           },
           "price": 22,
           "priceFrom": false,
@@ -1931,20 +1931,18 @@
       "icon": "lemonade",
       "items": [
         {
-          "id": "lemonade-berry",
+          "id": "lemonade-barbaris-hibiscus",
           "name": {
-            "ru": "Ягодный",
-            "en": "Berry",
-            "ka": "კენკრის",
-            "tr": "Orman meyveli",
-            "auto": ""
+            "ru": "Barbaris-Hibiscus",
+            "en": "Barbaris-Hibiscus",
+            "ka": "Barbaris-Hibiscus",
+            "tr": "Barbaris-Hibiscus"
           },
           "desc": {
             "ru": "",
             "en": "",
             "ka": "",
-            "tr": "",
-            "auto": ""
+            "tr": ""
           },
           "price": null,
           "priceFrom": false,
@@ -1953,35 +1951,39 @@
           "variants": [
             {
               "label": null,
-              "amount": 0.5,
+              "amount": 0.4,
               "unit": "l",
-              "price": 12
+              "price": 12,
+              "salePrice": 8
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 24
+              "price": 24,
+              "salePrice": 16
             }
           ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "lemonade-fruit",
+          "id": "lemonade-mango-basil",
           "name": {
-            "ru": "Фруктовый",
-            "en": "Fruit",
-            "ka": "ხილის",
-            "tr": "Meyveli",
-            "auto": ""
+            "ru": "Mango Basil",
+            "en": "Mango Basil",
+            "ka": "Mango Basil",
+            "tr": "Mango Basil"
           },
           "desc": {
             "ru": "",
             "en": "",
             "ka": "",
-            "tr": "",
-            "auto": ""
+            "tr": ""
           },
           "price": null,
           "priceFrom": false,
@@ -1990,35 +1992,39 @@
           "variants": [
             {
               "label": null,
-              "amount": 0.5,
+              "amount": 0.4,
               "unit": "l",
-              "price": 12
+              "price": 12,
+              "salePrice": 8
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 24
+              "price": 24,
+              "salePrice": 16
             }
           ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "lemonade-tropical",
+          "id": "lemonade-aloe-lychee",
           "name": {
-            "ru": "Тропический",
-            "en": "Tropical",
-            "ka": "ტროპიკული",
-            "tr": "Tropikal",
-            "auto": ""
+            "ru": "Aloe Lychee",
+            "en": "Aloe Lychee",
+            "ka": "Aloe Lychee",
+            "tr": "Aloe Lychee"
           },
           "desc": {
             "ru": "",
             "en": "",
             "ka": "",
-            "tr": "",
-            "auto": ""
+            "tr": ""
           },
           "price": null,
           "priceFrom": false,
@@ -2027,35 +2033,39 @@
           "variants": [
             {
               "label": null,
-              "amount": 0.5,
+              "amount": 0.4,
               "unit": "l",
-              "price": 12
+              "price": 12,
+              "salePrice": 8
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 24
+              "price": 24,
+              "salePrice": 16
             }
           ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "lemonade-citrus",
+          "id": "lemonade-violet-berry",
           "name": {
-            "ru": "Цитрусовый",
-            "en": "Citrus",
-            "ka": "ციტრუსის",
-            "tr": "Narenciyeli",
-            "auto": ""
+            "ru": "Violet Berry",
+            "en": "Violet Berry",
+            "ka": "Violet Berry",
+            "tr": "Violet Berry"
           },
           "desc": {
             "ru": "",
             "en": "",
             "ka": "",
-            "tr": "",
-            "auto": ""
+            "tr": ""
           },
           "price": null,
           "priceFrom": false,
@@ -2064,21 +2074,151 @@
           "variants": [
             {
               "label": null,
-              "amount": 0.5,
+              "amount": 0.4,
               "unit": "l",
-              "price": 12
+              "price": 12,
+              "salePrice": 8
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 24
+              "price": 24,
+              "salePrice": 16
             }
           ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "lemonade-raspberry-lime",
+          "name": {
+            "ru": "Raspberry Lime",
+            "en": "Raspberry Lime",
+            "ka": "Raspberry Lime",
+            "tr": "Raspberry Lime"
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": null,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [
+            {
+              "label": null,
+              "amount": 0.4,
+              "unit": "l",
+              "price": 12,
+              "salePrice": 8
+            },
+            {
+              "label": null,
+              "amount": 1,
+              "unit": "l",
+              "price": 24,
+              "salePrice": 16
+            }
+          ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "lemonade-green-paradise",
+          "name": {
+            "ru": "Green Paradise",
+            "en": "Green Paradise",
+            "ka": "Green Paradise",
+            "tr": "Green Paradise"
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": null,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [
+            {
+              "label": null,
+              "amount": 0.4,
+              "unit": "l",
+              "price": 12,
+              "salePrice": 8
+            },
+            {
+              "label": null,
+              "amount": 1,
+              "unit": "l",
+              "price": 24,
+              "salePrice": 16
+            }
+          ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "lemonade-citrus-lemonade",
+          "name": {
+            "ru": "Citrus Lemonade",
+            "en": "Citrus Lemonade",
+            "ka": "Citrus Lemonade",
+            "tr": "Citrus Lemonade"
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": null,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [
+            {
+              "label": null,
+              "amount": 0.4,
+              "unit": "l",
+              "price": 12,
+              "salePrice": 8
+            },
+            {
+              "label": null,
+              "amount": 1,
+              "unit": "l",
+              "price": 24,
+              "salePrice": 16
+            }
+          ],
+          "sale": {
+            "on": true,
+            "price": null
+          },
           "photo": "",
           "hidden": false
         }
-      ]
+      ],
+      "isNew": true
     },
     {
       "id": "cold-drinks",
@@ -2688,9 +2828,9 @@
       "id": "tea-signature",
       "layout": "list",
       "title": {
-        "ru": "Чаи фирменные",
+        "ru": "Чаи авторские",
         "en": "Signature teas",
-        "ka": "საფირმო ჩაი",
+        "ka": "საავტორო ჩაი",
         "tr": "Özel çaylar",
         "auto": ""
       },
@@ -2704,126 +2844,163 @@
       "icon": "tea",
       "items": [
         {
-          "id": "tea-forest-tale",
+          "id": "tea-sea-buckthorn-and-orange",
           "name": {
-            "ru": "Лесная история",
-            "en": "Forest Tale",
-            "ka": "ტყის ამბავი",
-            "tr": "Orman Masalı",
-            "auto": ""
+            "ru": "Sea Buckthorn & Orange",
+            "en": "Sea Buckthorn & Orange",
+            "ka": "Sea Buckthorn & Orange",
+            "tr": "Sea Buckthorn & Orange"
           },
           "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
+            "ru": "Облепиха, апельсин, чёрный чай Ассам.",
+            "en": "Sea buckthorn, orange, Assam black tea.",
+            "ka": "ქაცვი, ფორთოხალი, შავი ჩაი ასამი.",
+            "tr": "Deniz iğdesi, portakal, Assam siyah çayı."
           },
           "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "tea-orange-for-no-reason",
+          "id": "tea-tropical",
           "name": {
-            "ru": "Апельсин без повода",
-            "en": "Orange for No Reason",
-            "ka": "ფორთოხალი უმიზეზოდ",
-            "tr": "Sebepsiz Portakal",
-            "auto": ""
+            "ru": "Tropical",
+            "en": "Tropical",
+            "ka": "Tropical",
+            "tr": "Tropical"
           },
           "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
+            "ru": "Манго, маракуйя, ананас, зелёный чай Сенча.",
+            "en": "Mango, passion fruit, pineapple, Sencha green tea.",
+            "ka": "მანგო, მარაკუია, ანანასი, მწვანე ჩაი სენჩა.",
+            "tr": "Mango, çarkıfelek meyvesi, ananas, Sencha yeşil çayı."
           },
           "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "tea-mango-where-have-you-been",
+          "id": "tea-sour-berry",
           "name": {
-            "ru": "Манго, ты где был?",
-            "en": "Mango, Where Have You Been?",
-            "ka": "მანგო, სად იყავი?",
-            "tr": "Mango, Neredeydin?",
-            "auto": ""
+            "ru": "Sour Berry",
+            "en": "Sour Berry",
+            "ka": "Sour Berry",
+            "tr": "Sour Berry"
           },
           "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
+            "ru": "Клюква, ежевика, гранат, каркаде.",
+            "en": "Cranberry, blackberry, pomegranate, hibiscus.",
+            "ka": "შტოში, მაყვალი, ბროწეული, ჰიბისკუსი.",
+            "tr": "Kızılcık, böğürtlen, nar, hibiskus."
           },
           "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
           "photo": "",
           "hidden": false
         },
         {
-          "id": "tea-dessert-pretending-to-be-tea",
+          "id": "tea-lychee-and-pear",
           "name": {
-            "ru": "Десерт притворился чаем",
-            "en": "Dessert Pretending to Be Tea",
-            "ka": "დესერტი ვითომ ჩაია",
-            "tr": "Çay Kılığında Tatlı",
-            "auto": ""
+            "ru": "Lychee & Pear",
+            "en": "Lychee & Pear",
+            "ka": "Lychee & Pear",
+            "tr": "Lychee & Pear"
           },
           "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
+            "ru": "Личи, груша, ананас, жасминовый чай.",
+            "en": "Lychee, pear, pineapple, jasmine tea.",
+            "ka": "ლიჩი, მსხალი, ანანასი, ჟასმინის ჩაი.",
+            "tr": "Liçi, armut, ananas, yasemin çayı."
           },
           "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
           "photo": "",
-          "hidden": true
+          "hidden": false
         },
         {
-          "id": "tea-ginger-bites",
+          "id": "tea-strawberry-and-raspberry",
           "name": {
-            "ru": "Имбирь кусается",
-            "en": "Ginger Bites",
-            "ka": "ჯანჯაფილი იკბინება",
-            "tr": "Zencefil Isırır",
-            "auto": ""
+            "ru": "Strawberry & Raspberry",
+            "en": "Strawberry & Raspberry",
+            "ka": "Strawberry & Raspberry",
+            "tr": "Strawberry & Raspberry"
           },
           "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
+            "ru": "Клубника, малина, апельсин, гречишный чай.",
+            "en": "Strawberry, raspberry, orange, buckwheat tea.",
+            "ka": "მარწყვი, ჟოლო, ფორთოხალი, წიწიბურას ჩაი.",
+            "tr": "Çilek, ahududu, portakal, karabuğday çayı."
           },
           "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
           "photo": "",
-          "hidden": true
+          "hidden": false
+        },
+        {
+          "id": "tea-citrus-mix",
+          "name": {
+            "ru": "Citrus Mix",
+            "en": "Citrus Mix",
+            "ka": "Citrus Mix",
+            "tr": "Citrus Mix"
+          },
+          "desc": {
+            "ru": "Апельсин, грейпфрут, лайм, чёрный чай Эрл Грей.",
+            "en": "Orange, grapefruit, lime, Earl Grey black tea.",
+            "ka": "ფორთოხალი, გრეიპფრუტი, ლაიმი, შავი ჩაი ერლ გრეი.",
+            "tr": "Portakal, greyfurt, misket limonu, Earl Grey siyah çayı."
+          },
+          "price": 21,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [],
+          "sale": {
+            "on": true,
+            "price": 18
+          },
+          "photo": "",
+          "hidden": false
         }
-      ]
+      ],
+      "isNew": true
     },
     {
       "id": "milkshakes",
@@ -3223,9 +3400,9 @@
     "to": "2026-12-05",
     "text": {
       "ru": "04.12 и 05.12 — специальные цены на новые позиции меню",
-      "en": "",
-      "ka": "",
-      "tr": ""
+      "en": "December 4 and 5 — special prices on new menu items",
+      "ka": "4 და 5 დეკემბერს — სპეციალური ფასები მენიუს ახალ პოზიციებზე",
+      "tr": "4 ve 5 Aralık — yeni menü ürünlerinde özel fiyatlar"
     }
   }
 }

@@ -93,7 +93,7 @@ _item_fields: &item_fields
   - { name: price, label: "Цена, ₾", hint: "Обычная цена. При скидке она станет зачёркнутой", widget: number, value_type: float, required: false }
   - name: sale
     label: "Скидка"
-    hint: "Нажмите, чтобы добавить скидку. Включена — обычная цена зачёркнута, рядом цена со скидкой, слева у карточки оранжевая полоска"
+    hint: "Нажмите, чтобы добавить скидку. Включена — обычная цена зачёркнута, рядом цена со скидкой, слева у карточки оранжевая полоска. У позиций с вариантами (0,4 л / 1 л) цены со скидкой ставятся в каждом варианте"
     widget: object
     required: false
     collapsed: false
@@ -119,6 +119,7 @@ _item_fields: &item_fields
       - { name: amount, label: "Объём / вес", widget: number, value_type: float, required: false }
       - *unit
       - { name: price, label: "Цена, ₾", widget: number, value_type: float }
+      - { name: salePrice, label: "Цена со скидкой, ₾", hint: "Работает, когда у позиции включена «Скидка»", widget: number, value_type: float, required: false }
   - { name: photo, label: "Фото", widget: image, required: false }
   - { name: thumb, widget: hidden }
   - { name: hidden, label: "Скрыть с сайта", hint: "Например, если закончилось", widget: boolean, default: false, required: false }

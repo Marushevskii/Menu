@@ -163,7 +163,8 @@
     // старая цена (на странице ивента) — зачёркнутая перед новой
     let old = has(it.oldPrice) && has(it.price) ? `<s class="item-old">${esc(money(it.oldPrice))}</s>` : "";
     // скидка из админки: обычная цена зачёркнута, рядом — цена со скидкой (если у раздела заданы даты — только в эти дни)
-    const sale = it.sale && it.sale.on && has(it.sale.price) && has(it.price) && +it.sale.price < +it.price && saleOpen(tabs[currentTab]);
+    const saleOn = !!(it.sale && it.sale.on) && saleOpen(tabs[currentTab]);
+    const sale = saleOn && has(it.sale.price) && has(it.price) && +it.sale.price < +it.price;
     if (sale) {
       old = `<s class="item-old">${esc(money(it.price))}</s>`;
       price = `<span class="item-new">${esc(money(it.sale.price))}</span>`;
@@ -171,14 +172,18 @@
     // короткое описание (новые позиции) — над составом
     const tagline = t(it.tagline);
     const vars = (it.variants || []).filter((v) => has(v.price));
+    // скидка у вариантов (лимонады 0,4 л / 1 л): у каждого своя «цена со скидкой»
+    const vSale = (v) => saleOn && has(v.salePrice) && +v.salePrice < +v.price;
+    const vPrice = (v) => vSale(v) ? `<s class="item-old">${esc(money(v.price))}</s><span class="item-new">${esc(money(v.salePrice))}</span>` : esc(money(v.price));
+    const anySale = sale || vars.some(vSale);
     // варианты с подписью (джерки: куриные / свиные) — строками «подпись ··· цена»;
     // без подписи (лимонады 0,5 л / 1 л) — плашками
     const labeled = vars.some((v) => t(v.label));
     const variants = !vars.length ? "" : labeled
-      ? `<div class="vrows">${vars.map((v) => `<div class="vrow"><span>${t(v.label) ? esc(t(v.label)) + (amount(v.amount, v.unit) ? ` <i class="vamt">${esc(amount(v.amount, v.unit))}</i>` : "") : esc(amount(v.amount, v.unit))}</span><span class="lead"></span><b>${esc(money(v.price))}</b></div>`).join("")}</div>`
-      : `<div class="variants">${vars.map((v) => `<span class="variant">${esc(amount(v.amount, v.unit))} <b>${esc(money(v.price))}</b></span>`).join("")}</div>`;
+      ? `<div class="vrows">${vars.map((v) => `<div class="vrow"><span>${t(v.label) ? esc(t(v.label)) + (amount(v.amount, v.unit) ? ` <i class="vamt">${esc(amount(v.amount, v.unit))}</i>` : "") : esc(amount(v.amount, v.unit))}</span><span class="lead"></span><b>${vPrice(v)}</b></div>`).join("")}</div>`
+      : `<div class="variants">${vars.map((v) => `<span class="variant">${esc(amount(v.amount, v.unit))} <b>${vPrice(v)}</b></span>`).join("")}</div>`;
     const amtHtml = amt ? `<div class="item-amount">${esc(amt)}</div>` : "";
-    return `<article class="item${sale ? " on-sale" : ""}${tagline ? " has-more" : ""}">
+    return `<article class="item${anySale ? " on-sale" : ""}${tagline ? " has-more" : ""}">
       ${photoHtml(it, sec)}
       <div class="item-body">
         <div class="item-head"><div class="item-name">${esc(t(it.name))}</div>${price ? `<span class="lead"></span><div class="item-price">${old}${sale ? price : esc(price)}</div>` : ""}</div>

@@ -755,3 +755,6 @@ html.locked, html.locked body { overflow: hidden; }
   font-family: var(--serif); font-weight: 600; font-size: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--amber);
 }
 .item-group::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(169,157,139,.4), transparent); }
+
+/* скидка у вариантов (лимонады 0,4 л / 1 л): старая цена зачёркнута, рядом новая */
+.on-sale .variant .item-old, .on-sale .vrow .item-old { margin-right: 4px; font-size: 12px; }
