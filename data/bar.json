@@ -1931,12 +1931,12 @@
       "icon": "lemonade",
       "items": [
         {
-          "id": "lemonade-barbaris-hibiscus",
+          "id": "lemonade-barberry-hibiscus",
           "name": {
-            "ru": "Barbaris-Hibiscus",
-            "en": "Barbaris-Hibiscus",
-            "ka": "Barbaris-Hibiscus",
-            "tr": "Barbaris-Hibiscus"
+            "ru": "Barberry Hibiscus",
+            "en": "Barberry Hibiscus",
+            "ka": "Barberry Hibiscus",
+            "tr": "Barberry Hibiscus"
           },
           "desc": {
             "ru": "",
