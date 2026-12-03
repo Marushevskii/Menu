@@ -94,5 +94,23 @@
     "en": "Open special offers",
     "ka": "სპეციალური შეთავაზებების გახსნა",
     "tr": "Özel teklifleri aç"
+  },
+  "newBadge": {
+    "ru": "NEW",
+    "en": "NEW",
+    "ka": "NEW",
+    "tr": "NEW"
+  },
+  "showDesc": {
+    "ru": "Описание",
+    "en": "Description",
+    "ka": "აღწერა",
+    "tr": "Açıklama"
+  },
+  "hideDesc": {
+    "ru": "Скрыть",
+    "en": "Hide",
+    "ka": "დამალვა",
+    "tr": "Gizle"
   }
 }

@@ -88,8 +88,20 @@ _icon: &icon
 _item_fields: &item_fields
   - { name: id, widget: hidden, default: "{{uuid_short}}" }
   - { name: name, label: "Название", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
-  - { name: desc, label: "Состав / описание", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs }
-  - { name: price, label: "Цена, ₾", widget: number, value_type: float, required: false }
+  - { name: desc, label: "Состав", hint: "Виден сразу под названием", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs }
+  - { name: tagline, label: "Описание", hint: "Прячется за кнопкой «Описание» — гость нажимает, и карточка раскрывается. Можно не заполнять", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs_text }
+  - { name: price, label: "Цена, ₾", hint: "Обычная цена. При скидке она станет зачёркнутой", widget: number, value_type: float, required: false }
+  - name: sale
+    label: "Скидка"
+    hint: "Нажмите, чтобы добавить скидку. Включена — обычная цена зачёркнута, рядом цена со скидкой, слева у карточки оранжевая полоска"
+    widget: object
+    required: false
+    collapsed: false
+    summary: "{{fields.price}} ₾"
+    fields:
+      - { name: on, label: "Скидка включена", hint: "Выключите — скидка пропадёт, а цена со скидкой сохранится на следующий раз", widget: boolean, default: true }
+      - { name: price, label: "Цена со скидкой, ₾", widget: number, value_type: float, required: false }
+  - { name: group, label: "Подзаголовок перед позицией", hint: "Например «Spritz»: появится над этой позицией внутри раздела, без отдельной кнопки в ленте. Обычно пусто", widget: object, collapsed: true, summary: "{{fields.ru}}", required: false, fields: *langs }
   - { name: priceFrom, label: "Цена «от»", hint: "На сайте будет «от 8 ₾»", widget: boolean, default: false, required: false }
   - { name: amount, label: "Объём / вес (число)", widget: number, value_type: float, required: false }
   - *unit
@@ -117,6 +129,7 @@ _section_fields: &section_fields
   - { name: layout, widget: hidden, default: list }
   - { name: title, label: "Название раздела", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
   - { name: note, label: "Примечание под названием", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs_text }
+  - { name: isNew, label: "Новинка", hint: "В ленте разделов у кнопки появится маленькое NEW", widget: boolean, default: false, required: false }
   - *icon
   - name: items
     label: "Позиции"
@@ -234,6 +247,18 @@ collections:
         fields:
           - { name: id, widget: hidden }
           - { name: icon, widget: hidden }
+          - name: saleBanner
+            label: "Плашка о скидках"
+            hint: "Строка под «Меню». Если заданы даты — плашка и все скидки этой вкладки видны только в эти дни"
+            widget: object
+            required: false
+            collapsed: true
+            summary: "{{fields.text.ru}}"
+            fields:
+              - { name: show, label: "Показывать плашку", widget: boolean, default: true }
+              - { name: from, label: "Скидки с", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: to, label: "Скидки по (включительно)", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: text, label: "Текст плашки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs_text }
           - { name: title, label: "Название вкладки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: menuLabel, label: "Подпись «Меню» под заголовком", widget: boolean, default: true, required: false }
           - { name: sections, label: "Разделы", label_singular: "раздел", widget: list, allow_duplicate: false, collapsed: true, summary: "{{fields.title.ru}}   {{fields.title.auto}}", fields: *section_fields }
@@ -244,6 +269,18 @@ collections:
         fields:
           - { name: id, widget: hidden }
           - { name: icon, widget: hidden }
+          - name: saleBanner
+            label: "Плашка о скидках"
+            hint: "Строка под «Меню». Если заданы даты — плашка и все скидки этой вкладки видны только в эти дни"
+            widget: object
+            required: false
+            collapsed: true
+            summary: "{{fields.text.ru}}"
+            fields:
+              - { name: show, label: "Показывать плашку", widget: boolean, default: true }
+              - { name: from, label: "Скидки с", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: to, label: "Скидки по (включительно)", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: text, label: "Текст плашки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs_text }
           - { name: title, label: "Название вкладки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: menuLabel, label: "Подпись «Меню» под заголовком", widget: boolean, default: true, required: false }
           - { name: sections, label: "Разделы", label_singular: "раздел", widget: list, allow_duplicate: false, collapsed: true, summary: "{{fields.title.ru}}   {{fields.title.auto}}", fields: *section_fields }
@@ -294,6 +331,18 @@ collections:
         fields:
           - { name: id, widget: hidden }
           - { name: icon, widget: hidden }
+          - name: saleBanner
+            label: "Плашка о скидках"
+            hint: "Строка под «Меню». Если заданы даты — плашка и все скидки этой вкладки видны только в эти дни"
+            widget: object
+            required: false
+            collapsed: true
+            summary: "{{fields.text.ru}}"
+            fields:
+              - { name: show, label: "Показывать плашку", widget: boolean, default: true }
+              - { name: from, label: "Скидки с", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: to, label: "Скидки по (включительно)", hint: "Можно оставить пустым", widget: datetime, date_format: "DD.MM.YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: text, label: "Текст плашки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", required: false, fields: *langs_text }
           - { name: title, label: "Название вкладки", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: menuLabel, label: "Подпись «Меню» под заголовком", widget: boolean, default: true, required: false }
           - { name: tabLabel, label: "Подпись на нижней кнопке", hint: "Короткая, чтобы помещалась", widget: object, collapsed: true, summary: "{{fields.ru}}", fields: *langs }
@@ -462,6 +511,9 @@ collections:
           - { name: unit_ml, label: "Единица «мл»", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: unit_l, label: "Единица «л»", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: unit_g, label: "Единица «г»", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
+          - { name: newBadge, label: "Метка новинки в ленте разделов («NEW»)", widget: object, collapsed: true, summary: "{{fields.ru}}", fields: *langs }
+          - { name: showDesc, label: "Кнопка «Описание» у позиции", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
+          - { name: hideDesc, label: "Кнопка «Скрыть» у раскрытой позиции", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: eventBack, label: "Ивент: кнопка «Вернуться в меню»", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: eventHide, label: "Ивент: «Отпустите, чтобы скрыть»", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }
           - { name: eventOpen, label: "Ивент: подсказка для незрячих на кнопке", widget: object, collapsed: true, summary: "{{fields.ru}}   {{fields.auto}}", fields: *langs }

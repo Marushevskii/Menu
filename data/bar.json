@@ -30,22 +30,26 @@
       "icon": "cocktail",
       "items": [
         {
-          "id": "pi-a-colada",
+          "id": "long-island",
           "name": {
-            "ru": "Пина Колада",
-            "en": "Piña Colada",
-            "ka": "პინა კოლადა",
-            "tr": "Piña Colada",
-            "auto": ""
+            "ru": "Long Island",
+            "en": "Long Island",
+            "ka": "Long Island",
+            "tr": "Long Island"
           },
           "desc": {
-            "ru": "сливки, ананас, кокос, ром",
-            "en": "cream, pineapple, coconut, rum",
-            "ka": "ნაღები, ანანასი, ქოქოსი, რომი",
-            "tr": "krema, ananas, hindistan cevizi, rom",
-            "auto": ""
+            "ru": "Водка, джин, ром, текила, апельсиновый ликёр, лимон, Coca-Cola.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Крепкий классический коктейль с насыщенным цитрусовым вкусом и мягкой сладостью колы.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 25,
           "priceFrom": false,
           "amount": null,
           "unit": "",
@@ -54,49 +58,29 @@
           "hidden": false
         },
         {
-          "id": "gin-and-tonic",
+          "id": "gin-tonic",
           "name": {
-            "ru": "Джин Тоник",
-            "en": "Gin & Tonic",
-            "ka": "ჯინ-ტონიკი",
-            "tr": "Cin Tonik",
-            "auto": ""
+            "ru": "Gin Tonic",
+            "en": "Gin Tonic",
+            "ka": "Gin Tonic",
+            "tr": "Gin Tonic"
           },
           "desc": {
-            "ru": "джин, швепс, лимон",
-            "en": "gin, Schweppes, lemon",
-            "ka": "ჯინი, შვეპსი, ლიმონი",
-            "tr": "cin, Schweppes, limon",
-            "auto": ""
+            "ru": "Джин, тоник, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Освежающая классика с можжевеловыми нотами и приятной горчинкой тоника.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "long-island",
-          "name": {
-            "ru": "Лонг Айленд",
-            "en": "Long Island",
-            "ka": "ლონგ აილენდი",
-            "tr": "Long Island",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "водка, текила, трипл сек, ром, джин, кола, лимон, лайм",
-            "en": "vodka, tequila, triple sec, rum, gin, cola, lemon, lime",
-            "ka": "არაყი, ტეკილა, ტრიპლ სეკი, რომი, ჯინი, კოლა, ლიმონი, ლაიმი",
-            "tr": "votka, tekila, triple sec, rom, cin, kola, limon, misket limonu",
-            "auto": ""
-          },
-          "price": 25,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -104,23 +88,27 @@
         {
           "id": "cuba-libre",
           "name": {
-            "ru": "Куба Либре",
+            "ru": "Cuba Libre",
             "en": "Cuba Libre",
-            "ka": "კუბა ლიბრე",
-            "tr": "Cuba Libre",
-            "auto": ""
+            "ka": "Cuba Libre",
+            "tr": "Cuba Libre"
           },
           "desc": {
-            "ru": "ром, кола, лимон, лайм",
-            "en": "rum, cola, lemon, lime",
-            "ka": "რომი, კოლა, ლიმონი, ლაიმი",
-            "tr": "rom, kola, limon, misket limonu",
-            "auto": ""
+            "ru": "Золотой ром, Coca-Cola, лимон, лайм.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 19,
+          "tagline": {
+            "ru": "Сочетание мягкого золотого рома, сладости колы и цитрусовой свежести.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -128,47 +116,27 @@
         {
           "id": "margarita",
           "name": {
-            "ru": "Маргарита",
+            "ru": "Margarita",
             "en": "Margarita",
-            "ka": "მარგარიტა",
-            "tr": "Margarita",
-            "auto": ""
+            "ka": "Margarita",
+            "tr": "Margarita"
           },
           "desc": {
-            "ru": "текила, трипл сек, лимон",
-            "en": "tequila, triple sec, lemon",
-            "ka": "ტეკილა, ტრიპლ სეკი, ლიმონი",
-            "tr": "tekila, triple sec, limon",
-            "auto": ""
+            "ru": "Текила, апельсиновый ликёр, лимон, соль.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "mai-tai",
-          "name": {
-            "ru": "Май Тай",
-            "en": "Mai Tai",
-            "ka": "მაი თაი",
-            "tr": "Mai Tai",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "ром, трипл сек, миндаль, лайм, лимон",
-            "en": "rum, triple sec, almond, lime, lemon",
-            "ka": "რომი, ტრიპლ სეკი, ნუში, ლაიმი, ლიმონი",
-            "tr": "rom, triple sec, badem, misket limonu, limon",
-            "auto": ""
+          "tagline": {
+            "ru": "Яркий цитрусовый коктейль с выразительной кислинкой и солёным акцентом.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
           "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -176,191 +144,111 @@
         {
           "id": "negroni",
           "name": {
-            "ru": "Негрони",
+            "ru": "Negroni",
             "en": "Negroni",
-            "ka": "ნეგრონი",
-            "tr": "Negroni",
-            "auto": ""
+            "ka": "Negroni",
+            "tr": "Negroni"
           },
           "desc": {
-            "ru": "кампари, джин, мартини россо, апельсин",
-            "en": "Campari, gin, Martini Rosso, orange",
-            "ka": "კამპარი, ჯინი, მარტინი როსო, ფორთოხალი",
-            "tr": "Campari, cin, Martini Rosso, portakal",
-            "auto": ""
+            "ru": "Джин, Campari, Martini Rosso.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Крепкий коктейль с благородной горечью, травяными нотами и ароматом апельсина.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
           "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
         },
         {
-          "id": "tequila-sunrise",
+          "id": "pornstar-martini",
           "name": {
-            "ru": "Текила Санрайз",
-            "en": "Tequila Sunrise",
-            "ka": "ტეკილა სანრაიზი",
-            "tr": "Tequila Sunrise",
-            "auto": ""
+            "ru": "Pornstar Martini",
+            "en": "Pornstar Martini",
+            "ka": "Pornstar Martini",
+            "tr": "Pornstar Martini"
           },
           "desc": {
-            "ru": "текила, апельсин, ананас, малина, гранат, лимон",
-            "en": "tequila, orange, pineapple, raspberry, pomegranate, lemon",
-            "ka": "ტეკილა, ფორთოხალი, ანანასი, ჟოლო, ბროწეული, ლიმონი",
-            "tr": "tekila, portakal, ananas, ahududu, nar, limon",
-            "auto": ""
+            "ru": "Водка, маракуйя, апельсиновый ликёр, ваниль, Prosecco.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "white-russian",
-          "name": {
-            "ru": "Белый русский",
-            "en": "White Russian",
-            "ka": "თეთრი რუსი",
-            "tr": "White Russian",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "сливки, водка, кофейный ликёр",
-            "en": "cream, vodka, coffee liqueur",
-            "ka": "ნაღები, არაყი, ყავის ლიქიორი",
-            "tr": "krema, votka, kahve likörü",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "old-fashioned",
-          "name": {
-            "ru": "Олд фешн",
-            "en": "Old Fashioned",
-            "ka": "ოლდ ფეშენი",
-            "tr": "Old Fashioned",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "биттер, бурбон",
-            "en": "bitters, bourbon",
-            "ka": "ბიტერი, ბურბონი",
-            "tr": "bitter, burbon",
-            "auto": ""
+          "tagline": {
+            "ru": "Яркий тропический коктейль с насыщенным вкусом маракуйи, нежной ванилью и воздушной пенкой. Игристое подаётся отдельно.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
           "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
         },
         {
-          "id": "whiskey-sour",
+          "id": "cosmopolitan",
           "name": {
-            "ru": "Виски сауэр",
-            "en": "Whiskey Sour",
-            "ka": "ვისკი საუერი",
-            "tr": "Whiskey Sour",
-            "auto": ""
+            "ru": "Cosmopolitan",
+            "en": "Cosmopolitan",
+            "ka": "Cosmopolitan",
+            "tr": "Cosmopolitan"
           },
           "desc": {
-            "ru": "виски, биттер, лимон",
-            "en": "whiskey, bitters, lemon",
-            "ka": "ვისკი, ბიტერი, ლიმონი",
-            "tr": "viski, bitter, limon",
-            "auto": ""
+            "ru": "Водка, апельсиновый ликёр, клюква, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "lemon-drop",
-          "name": {
-            "ru": "Лимон Дроп",
-            "en": "Lemon Drop",
-            "ka": "ლემონ დროპი",
-            "tr": "Lemon Drop",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "красный вермут, джин, апельсиновый ликёр, гранат, лимон",
-            "en": "red vermouth, gin, orange liqueur, pomegranate, lemon",
-            "ka": "წითელი ვერმუტი, ჯინი, ფორთოხლის ლიქიორი, ბროწეული, ლიმონი",
-            "tr": "kırmızı vermut, cin, portakal likörü, nar, limon",
-            "auto": ""
+          "tagline": {
+            "ru": "Элегантный кисло-сладкий коктейль с выразительным ягодным вкусом и цитрусовой свежестью.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
           "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
         },
         {
-          "id": "boulevardier",
+          "id": "jagerbomb",
           "name": {
-            "ru": "Бульвардье",
-            "en": "Boulevardier",
-            "ka": "ბულვარდიე",
-            "tr": "Boulevardier",
-            "auto": ""
+            "ru": "Jägerbomb",
+            "en": "Jägerbomb",
+            "ka": "Jägerbomb",
+            "tr": "Jägerbomb"
           },
           "desc": {
-            "ru": "бурбон, кампари, россо",
-            "en": "bourbon, Campari, Rosso",
-            "ka": "ბურბონი, კამპარი, როსო",
-            "tr": "burbon, Campari, Rosso",
-            "auto": ""
+            "ru": "Jägermeister, энергетический напиток.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Насыщенный травяной вкус в сочетании с освежающим энергетиком и необычной интерактивной подачей.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
           "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "sex-on-the-beach",
-          "name": {
-            "ru": "Секс на пляже",
-            "en": "Sex on the Beach",
-            "ka": "სექსი პლაჟზე",
-            "tr": "Sex on the Beach",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "водка, персиковый ликёр, ананасовый сок, ягодный сок",
-            "en": "vodka, peach liqueur, pineapple juice, berry juice",
-            "ka": "არაყი, ატმის ლიქიორი, ანანასის წვენი, კენკრის წვენი",
-            "tr": "votka, şeftali likörü, ananas suyu, orman meyvesi suyu",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -387,294 +275,645 @@
       "icon": "cocktail",
       "items": [
         {
-          "id": "pink-cactus",
+          "id": "hibiscus-rum-collins",
           "name": {
-            "ru": "Розовый кактус",
-            "en": "Pink Cactus",
-            "ka": "ვარდისფერი კაქტუსი",
-            "tr": "Pembe Kaktüs",
-            "auto": ""
+            "ru": "Hibiscus Rum Collins",
+            "en": "Hibiscus Rum Collins",
+            "ka": "Hibiscus Rum Collins",
+            "tr": "Hibiscus Rum Collins"
           },
           "desc": {
-            "ru": "апероль, джин, алоэ, лимон",
-            "en": "Aperol, gin, aloe, lemon",
-            "ka": "აპეროლი, ჯინი, ალოე, ლიმონი",
-            "tr": "Aperol, cin, aloe vera, limon",
-            "auto": ""
+            "ru": "Белый ром, каркаде, малина, лимон, содовая.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Освежающий ягодный коктейль с насыщенным вкусом малины, цветочной кислинкой гибискуса и мягкой сладостью.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
         },
         {
-          "id": "simple-milk",
+          "id": "cherry-almond-sour",
           "name": {
-            "ru": "Симпл милк",
-            "en": "Simple Milk",
-            "ka": "სიმპლ მილქი",
-            "tr": "Simple Milk",
-            "auto": ""
+            "ru": "Cherry Almond Sour",
+            "en": "Cherry Almond Sour",
+            "ka": "Cherry Almond Sour",
+            "tr": "Cherry Almond Sour"
           },
           "desc": {
-            "ru": "сливочный ликёр, банан, сливки, молоко, кофе, корица",
-            "en": "cream liqueur, banana, cream, milk, coffee, cinnamon",
-            "ka": "ნაღების ლიქიორი, ბანანი, ნაღები, რძე, ყავა, დარიჩინი",
-            "tr": "krema likörü, muz, krema, süt, kahve, tarçın",
-            "auto": ""
+            "ru": "Виски, вишня, миндаль, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Насыщенный вишнёвый вкус с нежной ореховой сладостью, цитрусовой кислинкой и воздушной пенкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
         },
         {
-          "id": "cosmo-flower",
+          "id": "bitter-temptation",
           "name": {
-            "ru": "Космо Флауэр",
-            "en": "Cosmo Flower",
-            "ka": "კოსმო ფლაუერი",
-            "tr": "Cosmo Flower",
-            "auto": ""
+            "ru": "Bitter Temptation",
+            "en": "Bitter Temptation",
+            "ka": "Bitter Temptation",
+            "tr": "Bitter Temptation"
           },
           "desc": {
-            "ru": "ром, блю кюрасао, манго, лимон, чёрная смородина",
-            "en": "rum, Blue Curaçao, mango, lemon, blackcurrant",
-            "ka": "რომი, ბლუ კიურასაო, მანგო, ლიმონი, შავი მოცხარი",
-            "tr": "rom, Blue Curaçao, mango, limon, siyah frenk üzümü",
-            "auto": ""
+            "ru": "Текила, грейпфрут, личи, лимон, содовая.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Яркое сочетание грейпфрутовой горчинки, нежной сладости личи и цитрусовой свежести.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "golden-hour",
+          "name": {
+            "ru": "Golden Hour",
+            "en": "Golden Hour",
+            "ka": "Golden Hour",
+            "tr": "Golden Hour"
+          },
+          "desc": {
+            "ru": "Лимончелло, золотой ром, миндаль, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Цитрусовый коктейль с мягкой миндальной сладостью и тёплыми нотами золотого рома.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "passion-theory",
+          "name": {
+            "ru": "Passion Theory",
+            "en": "Passion Theory",
+            "ka": "Passion Theory",
+            "tr": "Passion Theory"
+          },
+          "desc": {
+            "ru": "Золотой ром, апельсиновый ликёр, ананас, маракуйя, содовая.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Лёгкий тропический коктейль с сочным ананасом, яркой маракуйей и приятной фруктовой кислинкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "green-fever",
+          "name": {
+            "ru": "Green Fever",
+            "en": "Green Fever",
+            "ka": "Green Fever",
+            "tr": "Green Fever"
+          },
+          "desc": {
+            "ru": "Джин, груша, киви, лимон, тоник.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Освежающий фруктовый коктейль с балансом сочной сладости и благородной горечи тоника.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "smoky-old-fashioned",
+          "name": {
+            "ru": "Smoky Old Fashioned",
+            "en": "Smoky Old Fashioned",
+            "ka": "Smoky Old Fashioned",
+            "tr": "Smoky Old Fashioned"
+          },
+          "desc": {
+            "ru": "Виски, кленовый сироп, лимон, корица.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Крепкий дымный коктейль с мягкой кленовой сладостью, пряным ароматом и насыщенным послевкусием.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "moonspell",
+          "name": {
+            "ru": "Moonspell",
+            "en": "Moonspell",
+            "ka": "Moonspell",
+            "tr": "Moonspell"
+          },
+          "desc": {
+            "ru": "Джин, бузина, Blue Curaçao, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Нежный цветочно-цитрусовый коктейль с нотами бузины, апельсинового ликёра и воздушной пенкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "apple-garden",
+          "name": {
+            "ru": "Apple Garden",
+            "en": "Apple Garden",
+            "ka": "Apple Garden",
+            "tr": "Apple Garden"
+          },
+          "desc": {
+            "ru": "Джин, зелёное яблоко, киви, базилик, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Сочный яблочный вкус с освежающими нотами киви и ароматного базилика.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "wild-violet",
+          "name": {
+            "ru": "Wild Violet",
+            "en": "Wild Violet",
+            "ka": "Wild Violet",
+            "tr": "Wild Violet"
+          },
+          "desc": {
+            "ru": "Джин, апельсиновый ликёр, ежевика, фиалка, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Выразительный ягодно-цветочный коктейль с насыщенной ежевикой и тонким ароматом фиалки.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "mango-muse",
+          "name": {
+            "ru": "Mango Muse",
+            "en": "Mango Muse",
+            "ka": "Mango Muse",
+            "tr": "Mango Muse"
+          },
+          "desc": {
+            "ru": "Золотой ром, манго, апельсиновый ликёр, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Муссовый коктейль с ярким вкусом спелого манго и нежной текстурой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "dark-ritual",
+          "name": {
+            "ru": "Dark Ritual",
+            "en": "Dark Ritual",
+            "ka": "Dark Ritual",
+            "tr": "Dark Ritual"
+          },
+          "desc": {
+            "ru": "Jägermeister, тёмный ром, пряный сироп, лимон, корица.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Насыщенный пряно-травяной коктейль с глубиной тёмного рома, ароматом корицы и воздушной пенкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "rouge-club",
+          "name": {
+            "ru": "Rouge Club",
+            "en": "Rouge Club",
+            "ka": "Rouge Club",
+            "tr": "Rouge Club"
+          },
+          "desc": {
+            "ru": "Джин, гранат, малина, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Элегантный ягодный коктейль с насыщенным гранатом, спелой малиной и нежной пенкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "pink-alibi",
+          "name": {
+            "ru": "Pink Alibi",
+            "en": "Pink Alibi",
+            "ka": "Pink Alibi",
+            "tr": "Pink Alibi"
+          },
+          "desc": {
+            "ru": "Джин, Aperol, личи, алоэ вера, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Нежный фруктово-цветочный коктейль со свежестью алоэ, сладостью личи, лёгкой горчинкой и мерцающими частицами.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "limited-pina-colada",
+          "name": {
+            "ru": "Limited Piña Colada",
+            "en": "Limited Piña Colada",
+            "ka": "Limited Piña Colada",
+            "tr": "Limited Piña Colada"
+          },
+          "desc": {
+            "ru": "Белый ром, ананас, кокос, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Нежный тропический коктейль с насыщенным кокосовым вкусом, сочным ананасом и лёгкой цитрусовой кислинкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "cranberry-sour",
+          "name": {
+            "ru": "Cranberry Sour",
+            "en": "Cranberry Sour",
+            "ka": "Cranberry Sour",
+            "tr": "Cranberry Sour"
+          },
+          "desc": {
+            "ru": "Виски, Campari, клюква, гранат, апельсиновый ликёр, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Насыщенный ягодный коктейль с яркой кислинкой клюквы, благородной горчинкой Campari и нежной воздушной пенкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
+        },
+        {
+          "id": "strawberry-rose-spritz",
+          "name": {
+            "ru": "Strawberry Rosé Spritz",
+            "en": "Strawberry Rosé Spritz",
+            "ka": "Strawberry Rosé Spritz",
+            "tr": "Strawberry Rosé Spritz"
+          },
+          "desc": {
+            "ru": "Джин, клубника, роза, игристое брют, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Лёгкий ягодно-цветочный коктейль с насыщенным вкусом клубники, нежным ароматом розы и игристой свежестью.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          },
+          "group": {
+            "ru": "Spritz",
+            "en": "Spritz",
+            "ka": "Spritz",
+            "tr": "Spritz"
+          }
+        },
+        {
+          "id": "lychee-spritz",
+          "name": {
+            "ru": "Lychee Spritz",
+            "en": "Lychee Spritz",
+            "ka": "Lychee Spritz",
+            "tr": "Lychee Spritz"
+          },
+          "desc": {
+            "ru": "Личи, апельсиновый ликёр, игристое брют, лимон.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "tagline": {
+            "ru": "Нежный цветочно-фруктовый коктейль с выразительным вкусом личи и освежающими игристыми нотами.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false,
+          "sale": {
+            "on": true,
+            "price": 18
+          }
         },
         {
           "id": "limoncello-spritz",
           "name": {
-            "ru": "Лимончелло Шприц",
+            "ru": "Limoncello Spritz",
             "en": "Limoncello Spritz",
-            "ka": "ლიმონჩელო სპრიცი",
-            "tr": "Limoncello Spritz",
-            "auto": ""
+            "ka": "Limoncello Spritz",
+            "tr": "Limoncello Spritz"
           },
           "desc": {
-            "ru": "лимончелло, швепс, содовая, апельсин, мартини",
-            "en": "limoncello, Schweppes, soda, orange, Martini",
-            "ka": "ლიმონჩელო, შვეპსი, სოდა, ფორთოხალი, მარტინი",
-            "tr": "limoncello, Schweppes, soda, portakal, Martini",
-            "auto": ""
+            "ru": "Лимончелло, Prosecco, лимон, содовая.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Лёгкий игристый коктейль с ярким лимонным вкусом и приятной цитрусовой кислинкой.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
         },
         {
-          "id": "grasshopper",
+          "id": "aperol-spritz",
           "name": {
-            "ru": "Кузнечик",
-            "en": "Grasshopper",
-            "ka": "გრასჰოპერი",
-            "tr": "Grasshopper",
-            "auto": ""
+            "ru": "Aperol Spritz",
+            "en": "Aperol Spritz",
+            "ka": "Aperol Spritz",
+            "tr": "Aperol Spritz"
           },
           "desc": {
-            "ru": "мятный ликёр, кофейный ликёр, сливки",
-            "en": "mint liqueur, coffee liqueur, cream",
-            "ka": "პიტნის ლიქიორი, ყავის ლიქიორი, ნაღები",
-            "tr": "nane likörü, kahve likörü, krema",
-            "auto": ""
+            "ru": "Aperol, Prosecco, апельсин, содовая.",
+            "en": "",
+            "ka": "",
+            "tr": ""
           },
-          "price": 20,
+          "tagline": {
+            "ru": "Освежающий игристый коктейль с сочными апельсиновыми нотами и характерной горчинкой Aperol.",
+            "en": "",
+            "ka": "",
+            "tr": ""
+          },
+          "price": 22,
           "priceFrom": false,
           "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "lemon-pie",
-          "name": {
-            "ru": "Лимонный пирог",
-            "en": "Lemon Pie",
-            "ka": "ლიმონის ღვეზელი",
-            "tr": "Limonlu Turta",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "ликёр Адвокат, лимон, ванильный сироп, корица",
-            "en": "Advocaat liqueur, lemon, vanilla syrup, cinnamon",
-            "ka": "ადვოკაატის ლიქიორი, ლიმონი, ვანილის სიროფი, დარიჩინი",
-            "tr": "Advocaat likörü, limon, vanilya şurubu, tarçın",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "pornstar-martini",
-          "name": {
-            "ru": "Порн стар мартини",
-            "en": "Pornstar Martini",
-            "ka": "პორნსტარ მარტინი",
-            "tr": "Pornstar Martini",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "малина, маракуйя, водка, ваниль, лимон",
-            "en": "raspberry, passion fruit, vodka, vanilla, lemon",
-            "ka": "ჟოლო, პასიფლორა, არაყი, ვანილი, ლიმონი",
-            "tr": "ahududu, çarkıfelek, votka, vanilya, limon",
-            "auto": ""
-          },
-          "price": 23,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "espresso-martini",
-          "name": {
-            "ru": "Эспрессо мартини",
-            "en": "Espresso Martini",
-            "ka": "ესპრესო მარტინი",
-            "tr": "Espresso Martini",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "водка, кофейный ликёр, эспрессо, ваниль",
-            "en": "vodka, coffee liqueur, espresso, vanilla",
-            "ka": "არაყი, ყავის ლიქიორი, ესპრესო, ვანილი",
-            "tr": "votka, kahve likörü, espresso, vanilya",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "espresso-tonic",
-          "name": {
-            "ru": "Эспрессо тоник",
-            "en": "Espresso Tonic",
-            "ka": "ესპრესო ტონიკი",
-            "tr": "Espresso Tonik",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "эспрессо, тоник, ром",
-            "en": "espresso, tonic, rum",
-            "ka": "ესპრესო, ტონიკი, რომი",
-            "tr": "espresso, tonik, rom",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "german-holidays",
-          "name": {
-            "ru": "Немецкие каникулы",
-            "en": "German Holidays",
-            "ka": "გერმანული არდადეგები",
-            "tr": "Alman Tatili",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "Егермейстер, ром, имбирь, миндаль, лимон",
-            "en": "Jägermeister, rum, ginger, almond, lemon",
-            "ka": "იაგერმაისტერი, რომი, ჯანჯაფილი, ნუში, ლიმონი",
-            "tr": "Jägermeister, rom, zencefil, badem, limon",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "aperol-spritz-air",
-          "name": {
-            "ru": "Апероль Шприц AIR",
-            "en": "Aperol Spritz AIR",
-            "ka": "აპეროლ სპრიცი AIR",
-            "tr": "Aperol Spritz AIR",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "апероль, швепс, содовая, апельсин, мартини",
-            "en": "Aperol, Schweppes, soda, orange, Martini",
-            "ka": "აპეროლი, შვეპსი, სოდა, ფორთოხალი, მარტინი",
-            "tr": "Aperol, Schweppes, soda, portakal, Martini",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
-          "variants": [],
-          "photo": "",
-          "hidden": false
-        },
-        {
-          "id": "caramel-bumble",
-          "name": {
-            "ru": "Карамельный бамбл",
-            "en": "Caramel Bumble",
-            "ka": "კარამელ ბამბლი",
-            "tr": "Karamel Bumble",
-            "auto": ""
-          },
-          "desc": {
-            "ru": "ром, апельсин, кофе, карамель",
-            "en": "rum, orange, coffee, caramel",
-            "ka": "რომი, ფორთოხალი, ყავა, კარამელი",
-            "tr": "rom, portakal, kahve, karamel",
-            "auto": ""
-          },
-          "price": 20,
-          "priceFrom": false,
-          "amount": null,
-          "unit": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
         }
-      ]
+      ],
+      "isNew": true
     },
     {
       "id": "shots",
@@ -1053,6 +1292,24 @@
           "hidden": false
         },
         {
+          "id": "da6c8bb4d665",
+          "name": {
+            "ru": "Калекцыя Майстра пшеничное",
+            "en": "Wheat beer",
+            "ka": "Wheat beer",
+            "tr": "Wheat beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
           "id": "beer-mead",
           "name": {
             "ru": "Калекцыя Майстра IPA",
@@ -1068,10 +1325,46 @@
             "tr": "",
             "auto": ""
           },
-          "price": 10,
+          "price": 12,
           "priceFrom": false,
           "amount": null,
           "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "b5d9627e1e46",
+          "name": {
+            "ru": "Лидское портер",
+            "en": "Porter beer",
+            "ka": "Porter beer",
+            "tr": "Porter beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "15647dab63a7",
+          "name": {
+            "ru": "Лидское Бархатное темное",
+            "en": "Dark beer",
+            "ka": "Dark beer",
+            "tr": "Dark beer",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 12,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -1209,7 +1502,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 15,
+          "price": 16,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1233,7 +1526,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 12,
+          "price": 13,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1257,7 +1550,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 12,
+          "price": 13,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1308,22 +1601,16 @@
           "hidden": false
         },
         {
-          "id": "askaneli",
+          "id": "ab7dbe3a65b3",
           "name": {
-            "ru": "Askaneli",
-            "en": "Askaneli",
-            "ka": "ასკანელი",
-            "tr": "Askaneli",
+            "ru": "Чача",
+            "en": "Chacha",
+            "ka": "ჭაჭა",
+            "tr": "Chacha",
             "auto": ""
           },
-          "desc": {
-            "ru": "",
-            "en": "",
-            "ka": "",
-            "tr": "",
-            "auto": ""
-          },
-          "price": 10,
+          "desc": null,
+          "price": 12,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1348,6 +1635,30 @@
             "auto": ""
           },
           "price": 12,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "askaneli",
+          "name": {
+            "ru": "Askaneli",
+            "en": "Askaneli",
+            "ka": "ასკანელი",
+            "tr": "Askaneli",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": "",
+            "auto": ""
+          },
+          "price": 10,
           "priceFrom": false,
           "amount": 50,
           "unit": "ml",
@@ -1404,6 +1715,42 @@
           "hidden": false
         },
         {
+          "id": "364542b4f335",
+          "name": {
+            "ru": "Martini Rosso",
+            "en": "Martini Rosso",
+            "ka": "Martini Rosso",
+            "tr": "Martini Rosso",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 11,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "dba18813cbf8",
+          "name": {
+            "ru": "Martini Extra Dry",
+            "en": "Martini Extra Dry",
+            "ka": "Martini Extra Dry",
+            "tr": "Martini Extra Dry",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 11,
+          "priceFrom": false,
+          "amount": 50,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
           "id": "nemiroff",
           "name": {
             "ru": "Nemiroff",
@@ -1448,6 +1795,24 @@
       },
       "icon": "wine",
       "items": [
+        {
+          "id": "7a9ae640ef13",
+          "name": {
+            "ru": "Sparkling Wine - Brut",
+            "en": "Sparkling Wine - Brut",
+            "ka": "Sparkling Wine - Brut",
+            "tr": "Sparkling Wine - Brut",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 50,
+          "priceFrom": false,
+          "amount": 0.7,
+          "unit": "ml",
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
         {
           "id": "wine-kindzmarauli",
           "name": {
@@ -1542,7 +1907,7 @@
           "unit": "l",
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": true
         }
       ]
     },
@@ -1590,13 +1955,13 @@
               "label": null,
               "amount": 0.5,
               "unit": "l",
-              "price": 10
+              "price": 12
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 20
+              "price": 24
             }
           ],
           "photo": "",
@@ -1627,13 +1992,13 @@
               "label": null,
               "amount": 0.5,
               "unit": "l",
-              "price": 10
+              "price": 12
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 20
+              "price": 24
             }
           ],
           "photo": "",
@@ -1664,13 +2029,13 @@
               "label": null,
               "amount": 0.5,
               "unit": "l",
-              "price": 10
+              "price": 12
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 20
+              "price": 24
             }
           ],
           "photo": "",
@@ -1701,13 +2066,13 @@
               "label": null,
               "amount": 0.5,
               "unit": "l",
-              "price": 10
+              "price": 12
             },
             {
               "label": null,
               "amount": 1,
               "unit": "l",
-              "price": 20
+              "price": 24
             }
           ],
           "photo": "",
@@ -1870,7 +2235,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 5,
+          "price": 6,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -1894,7 +2259,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 5,
+          "price": 6,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -1918,7 +2283,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 8,
+          "price": 9,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -1942,7 +2307,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 8,
+          "price": 9,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -1966,11 +2331,24 @@
             "tr": "",
             "auto": ""
           },
-          "price": 8,
+          "price": null,
           "priceFrom": false,
           "amount": null,
           "unit": null,
-          "variants": [],
+          "variants": [
+            {
+              "label": null,
+              "amount": 330,
+              "unit": "ml",
+              "price": 6
+            },
+            {
+              "label": null,
+              "amount": 500,
+              "unit": "ml",
+              "price": 8
+            }
+          ],
           "photo": "",
           "hidden": false
         }
@@ -2083,7 +2461,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 15,
+          "price": 16,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2107,7 +2485,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 15,
+          "price": 16,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2131,7 +2509,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 15,
+          "price": 16,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2224,7 +2602,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 15,
+          "price": 16,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2341,7 +2719,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 20,
+          "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2365,7 +2743,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 20,
+          "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2389,7 +2767,7 @@
             "tr": "",
             "auto": ""
           },
-          "price": 20,
+          "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
@@ -2413,13 +2791,13 @@
             "tr": "",
             "auto": ""
           },
-          "price": 20,
+          "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": true
         },
         {
           "id": "tea-ginger-bites",
@@ -2437,13 +2815,13 @@
             "tr": "",
             "auto": ""
           },
-          "price": 20,
+          "price": 21,
           "priceFrom": false,
           "amount": null,
           "unit": null,
           "variants": [],
           "photo": "",
-          "hidden": false
+          "hidden": true
         }
       ]
     },
@@ -2486,6 +2864,24 @@
           "priceFrom": false,
           "amount": null,
           "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": true
+        },
+        {
+          "id": "039369ca3983",
+          "name": {
+            "ru": "Oreo",
+            "en": "Oreo",
+            "ka": "Oreo",
+            "tr": "",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 20,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -2558,6 +2954,24 @@
           "priceFrom": false,
           "amount": null,
           "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "7fd3bb844827",
+          "name": {
+            "ru": "Шоколадный",
+            "en": "Chocolate",
+            "ka": "შოკოლადი",
+            "tr": "Çikolata",
+            "auto": ""
+          },
+          "desc": null,
+          "price": 18,
+          "priceFrom": false,
+          "amount": null,
+          "unit": "",
           "variants": [],
           "photo": "",
           "hidden": false
@@ -2693,7 +3107,7 @@
           "tr": "Kendini barmen gibi hisset ve kokteylini kendin oluştur",
           "auto": ""
         },
-        "price": 20,
+        "price": 22,
         "steps": [
           {
             "title": {
@@ -2795,12 +3209,23 @@
           "tr": "Araç kullananlar için özel bir teklifimiz var",
           "auto": ""
         },
-        "price": 12,
+        "price": 14,
         "steps": [],
         "photo": "",
         "hidden": false
       }
     ],
     "layout": "builder"
+  },
+  "saleBanner": {
+    "show": true,
+    "from": "2026-12-04",
+    "to": "2026-12-05",
+    "text": {
+      "ru": "04.12 и 05.12 — специальные цены на новые позиции меню",
+      "en": "",
+      "ka": "",
+      "tr": ""
+    }
   }
 }

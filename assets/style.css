@@ -700,3 +700,58 @@ html.locked, html.locked body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .hw-bats i, .hw-bats b, .hw-bats svg, .hw-star, .hw-win, .hw-eyes, .hw-spider, .hw-ghost, .hw-twinkle i, .hw-zombie, .theme-halloween .footer::before, .hw-title-left svg, .hw-bub, .hw-pin-l, .hw-pin-r { animation: none; }
 }
+
+/* ==========================================================================
+   СКИДКИ И НОВИНКИ
+   Позиция со скидкой: старая цена зачёркнута, рядом новая; слева у карточки оранжевая полоска.
+   Короткое описание (новые позиции) — над составом. «NEW» — в кнопке раздела-новинки.
+   Плашка о скидках — капсулой под «Меню».
+   ========================================================================== */
+:root { --sale: #f0a15f; }
+.on-sale { box-shadow: inset 3px 0 0 var(--sale); }
+.on-sale .item-old { margin-right: 6px; font-size: 13px; font-weight: 400; color: var(--muted); text-decoration-color: rgba(240,161,95,.85); text-decoration-thickness: 1.5px; }
+.item-new { color: var(--sale); }
+/* описание позиции — за кнопкой «Описание»: карточка плавно вытягивается вниз */
+/* кнопка «Описание» — мелкая, с тем же расстоянием до состава, что от названия до состава (gap карточки), без лишнего снизу */
+.desc-toggle {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 2px; margin: 1.4px 0 0; padding: 0;
+  font-size: 11.5px; line-height: 1.25; letter-spacing: .02em; color: var(--amber);
+}
+.desc-toggle svg { width: 12px; height: 12px; transition: transform .3s ease; }
+/* у карточки с «Описанием» снизу столько же воздуха, сколько между строками (а не обычные 11 px) */
+.item.has-more { padding-bottom: 2px; }
+.desc-toggle .dt-hide { display: none; }
+.item.open .desc-toggle .dt-show { display: none; }
+.item.open .desc-toggle .dt-hide { display: inline; }
+.item.open .desc-toggle svg { transform: rotate(180deg); }
+.item-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .32s ease; }
+.item-more > div { overflow: hidden; }
+.item.open .item-more { grid-template-rows: 1fr; }
+.item-tagline { padding: 2px 0 2.1px; font-size: 13.5px; line-height: 1.3; color: rgba(255,255,255,.84); font-style: italic;
+  opacity: 0; transition: opacity .25s ease; }
+.item.open .item-tagline { opacity: 1; transition-delay: .08s; }
+
+/* «NEW» не сдвигает название: якорь нулевой ширины сразу после первой буквы,
+   NEW стоит справа от верхней части заглавной — над строчными буквами */
+.chip-new-at { position: relative; display: inline-block; width: 0; height: 0; }
+.chip-new {
+  position: absolute; left: 1px; bottom: 7.4px;   /* чуть выше строчных букв названия (шрифт 14px) */
+  font-size: 9px; font-weight: 700; letter-spacing: .1em; line-height: 1; color: var(--sale); pointer-events: none; white-space: nowrap;
+}
+.chip.active .chip-new { color: #a8501a; }
+
+.sale-note {
+  display: flex; align-items: center; justify-content: center; gap: 8px; margin: 14px auto 0;
+  width: fit-content; max-width: calc(100% - 32px); padding: 8px 16px; border-radius: 999px;
+  font-family: var(--font); font-size: 14px; line-height: 1.35; text-align: left; color: var(--sale);
+  border: 1px solid rgba(240,161,95,.45); background: rgba(240,161,95,.1);
+}
+.sale-note svg { width: 18px; height: 18px; flex: none; }
+.hero .sale-note span { display: inline; margin: 0; font: inherit; color: inherit; }
+
+/* подзаголовок внутри раздела (например «Spritz» в «Авторских коктейлях») — мельче заголовка раздела */
+.item-group {
+  display: flex; align-items: center; gap: 12px; margin: 14px 0 2px;
+  font-family: var(--serif); font-weight: 600; font-size: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--amber);
+}
+.item-group::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(169,157,139,.4), transparent); }

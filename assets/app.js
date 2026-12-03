@@ -20,6 +20,7 @@
     snack: '<path d="M5 11 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0"/><path d="M5 11c.9 3 .9 7.6 0 10.6"/><path d="M19 11c-.9 3-.9 7.6 0 10.6"/><path d="M5 21.6 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0 q0.70 -1 1.40 0 t1.40 0"/><path d="M6.8 18.2c2.6 0 3.6-1.6 5.2-2.8s3-1.8 5.2-1.6"/><path d="M5.6 3.2l4.8.6-2.8 3.9z"/><path d="M13.8 2.8l4.6 1.8-3.8 3z"/><path d="M7.6 4.6h.01M15.6 4.5h.01"/>',
     gift: '<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13"/><path d="M12 8c-2 0-5-1-5-3s3-2 5 3c2-5 5-5 5-3s-3 3-5 3"/>',
     cake: '<path d="M4 21h16M5 21v-7h14v7"/><path d="M5 17c2 1 3-1 4.7 0s2.6 1 4.6 0 3 1 4.7 0"/><path d="M12 14v-4M12 7a1 1 0 0 0 1-1c0-1-1-2-1-2s-1 1-1 2a1 1 0 0 0 1 1z"/>',
+    percent: '<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',
     star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
     camera: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/>',
     umbrella: '<path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v7a2 2 0 0 1-4 0"/>',
@@ -106,7 +107,9 @@
       $("hero").innerHTML = `${icon}${th.scene ? th.scene() : ""}<h1>${esc(t(tab.title))}</h1>${t(tab.subtitle) ? `<span>${esc(t(tab.subtitle))}</span>` : ""}${t(tab.text) ? `<p class="ev-intro">${esc(t(tab.text))}</p>` : ""}`;
       return fitHero();
     }
-    $("hero").innerHTML = tab.hideTitle ? "" : `<h1>${esc(t(tab.title))}</h1>${tab.menuLabel === false ? "" : `<span>${esc(u("menu"))}</span>`}`;
+    const sb = tab.saleBanner;
+    const note = sb && sb.show && t(sb.text) && saleOpen(tab) ? `<p class="sale-note">${icon("percent")}<span>${esc(t(sb.text))}</span></p>` : "";
+    $("hero").innerHTML = tab.hideTitle ? "" : `<h1>${esc(t(tab.title))}</h1>${tab.menuLabel === false ? "" : `<span>${esc(u("menu"))}</span>`}${note}`;
     fitHero();
   }
 
@@ -121,6 +124,23 @@
       const size = parseFloat(getComputedStyle(h).fontSize);
       h.style.fontSize = Math.floor(size * avail / need) + "px";
     }
+  }
+
+  // название в кнопке ленты; у раздела-новинки «NEW» привязан к концу первой буквы — стоит справа от её верхней части
+  // (ширина у якоря нулевая, так что название не сдвигается)
+  function chipTitle(s) {
+    const title = t(s.title);
+    if (!s.isNew || !title) return esc(title);
+    const [first, ...rest] = [...title];
+    return `${esc(first)}<span class="chip-new-at"><span class="chip-new">${esc(u("newBadge") || "NEW")}</span></span>${esc(rest.join(""))}`;
+  }
+
+  // скидки раздела: если в «Плашке о скидках» заданы даты «с/по» — скидки и плашка видны только в эти дни
+  function saleOpen(tab) {
+    const b = tab && tab.saleBanner;
+    if (!b) return true;
+    const d = today();
+    return (!b.from || d >= b.from) && (!b.to || d <= b.to);
   }
 
   // «Показывать фото позиций» выключено в админке — карточки без фото (классический вид меню)
@@ -141,7 +161,15 @@
     let price = "";
     if (has(it.price)) price = it.priceFrom ? u("priceFrom").replace("{price}", money(it.price)) : money(it.price);
     // старая цена (на странице ивента) — зачёркнутая перед новой
-    const old = has(it.oldPrice) && has(it.price) ? `<s class="item-old">${esc(money(it.oldPrice))}</s>` : "";
+    let old = has(it.oldPrice) && has(it.price) ? `<s class="item-old">${esc(money(it.oldPrice))}</s>` : "";
+    // скидка из админки: обычная цена зачёркнута, рядом — цена со скидкой (если у раздела заданы даты — только в эти дни)
+    const sale = it.sale && it.sale.on && has(it.sale.price) && has(it.price) && +it.sale.price < +it.price && saleOpen(tabs[currentTab]);
+    if (sale) {
+      old = `<s class="item-old">${esc(money(it.price))}</s>`;
+      price = `<span class="item-new">${esc(money(it.sale.price))}</span>`;
+    }
+    // короткое описание (новые позиции) — над составом
+    const tagline = t(it.tagline);
     const vars = (it.variants || []).filter((v) => has(v.price));
     // варианты с подписью (джерки: куриные / свиные) — строками «подпись ··· цена»;
     // без подписи (лимонады 0,5 л / 1 л) — плашками
@@ -150,12 +178,14 @@
       ? `<div class="vrows">${vars.map((v) => `<div class="vrow"><span>${t(v.label) ? esc(t(v.label)) + (amount(v.amount, v.unit) ? ` <i class="vamt">${esc(amount(v.amount, v.unit))}</i>` : "") : esc(amount(v.amount, v.unit))}</span><span class="lead"></span><b>${esc(money(v.price))}</b></div>`).join("")}</div>`
       : `<div class="variants">${vars.map((v) => `<span class="variant">${esc(amount(v.amount, v.unit))} <b>${esc(money(v.price))}</b></span>`).join("")}</div>`;
     const amtHtml = amt ? `<div class="item-amount">${esc(amt)}</div>` : "";
-    return `<article class="item">
+    return `<article class="item${sale ? " on-sale" : ""}${tagline ? " has-more" : ""}">
       ${photoHtml(it, sec)}
       <div class="item-body">
-        <div class="item-head"><div class="item-name">${esc(t(it.name))}</div>${price ? `<span class="lead"></span><div class="item-price">${old}${esc(price)}</div>` : ""}</div>
+        <div class="item-head"><div class="item-name">${esc(t(it.name))}</div>${price ? `<span class="lead"></span><div class="item-price">${old}${sale ? price : esc(price)}</div>` : ""}</div>
         ${desc ? `<div class="item-desc">${esc(desc)}</div>` : ""}
         ${labeled ? variants + amtHtml : amtHtml + variants}
+        ${tagline ? `<button type="button" class="desc-toggle" aria-expanded="false"><span class="dt-show">${esc(u("showDesc") || "Описание")}</span><span class="dt-hide">${esc(u("hideDesc") || "Скрыть")}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="item-more"><div><div class="item-tagline">${esc(tagline)}</div></div></div>` : ""}
       </div>
     </article>`;
   }
@@ -236,7 +266,8 @@
       let body;
       if (s.layout === "builder") body = s.items.map((i) => (i.steps || []).length ? builderHtml(i) : `<div class="items">${itemHtml(i, s)}</div>`).join("");
       else if (s.layout === "promo") body = `<div class="items">${s.items.map(promoHtml).join("")}</div>`;
-      else body = `<div class="items">${s.items.map((i) => itemHtml(i, s)).join("")}</div>`;
+      // «Подзаголовок перед позицией» (например «Spritz» внутри «Авторских коктейлей») — без отдельной кнопки в ленте
+      else body = `<div class="items">${s.items.map((i) => (t(i.group) ? `<h3 class="item-group">${esc(t(i.group))}</h3>` : "") + itemHtml(i, s)).join("")}</div>`;
       const note = t(s.note);
       return `<section class="section" id="s-${s.id}" data-section="${s.id}">
         <h2 class="section-title">${esc(t(s.title))}${titleDeco ? titleDeco(si) : ""}</h2>
@@ -249,7 +280,7 @@
     $("chipsWrap").hidden = sections.length < 2;
     $("hero").classList.toggle("single", sections.length < 2);
     chips.innerHTML = sections.map((s, i) =>
-      `<button type="button" class="chip${i === 0 ? " active" : ""}" data-target="${s.id}">${esc(t(s.title))}</button>`).join("");
+      `<button type="button" class="chip${i === 0 ? " active" : ""}${s.isNew ? " is-new" : ""}" data-target="${s.id}">${chipTitle(s)}</button>`).join("");
 
     setupSpy();
     setupReveal();
@@ -681,6 +712,14 @@
     box.addEventListener("touchcancel", endDrag);
     sheet.addEventListener("click", (e) => { if (e.target === sheet || e.target.closest(".sheet-close")) closeSheet(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !sheet.hidden) closeSheet(); });
+
+    // «Описание» у позиции: карточка плавно вытягивается вниз и показывает описание
+    $("content").addEventListener("click", (e) => {
+      const b = e.target.closest(".desc-toggle");
+      if (!b) return;
+      const open = b.closest(".item").classList.toggle("open");
+      b.setAttribute("aria-expanded", open);
+    });
 
     // просмотр фото
     $("content").addEventListener("click", (e) => {
