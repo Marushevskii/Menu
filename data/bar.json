@@ -1933,7 +1933,7 @@
         {
           "id": "lemonade-barberry-hibiscus",
           "name": {
-            "ru": "Barberry Hibiscus",
+            "ru": "Barbaris Hibiscus",
             "en": "Barberry Hibiscus",
             "ka": "Barberry Hibiscus",
             "tr": "Barberry Hibiscus"
@@ -1969,7 +1969,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Яркий ягодный лимонад с насыщенным вкусом барбариса, выразительной кислинкой гибискуса и приятной сладостью малины.",
+            "en": "A bright berry lemonade with a rich barberry flavour, the expressive tartness of hibiscus and the pleasant sweetness of raspberry.",
+            "ka": "ნათელი კენკროვანი ლიმონათი კოწახურის მდიდარი გემოთი, ჰიბისკუსის გამოკვეთილი სიმჟავით და ჟოლოს სასიამოვნო სიტკბოთი.",
+            "tr": "Yoğun kadıntuzluğu tadı, hibiskusun belirgin ekşiliği ve ahududunun hoş tatlılığıyla canlı bir meyveli limonata."
+          }
         },
         {
           "id": "lemonade-mango-basil",
@@ -2010,7 +2016,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Экзотический лимонад с сочным вкусом спелого манго, ароматными нотами базилика и освежающим цитрусовым послевкусием.",
+            "en": "An exotic lemonade with the juicy taste of ripe mango, aromatic notes of basil and a refreshing citrus finish.",
+            "ka": "ეგზოტიკური ლიმონათი მწიფე მანგოს წვნიანი გემოთი, რეჰანის არომატული ნოტებით და გამაგრილებელი ციტრუსის შემდგომი გემოთი.",
+            "tr": "Olgun mangonun sulu tadı, fesleğenin aromatik notaları ve ferahlatıcı narenciye bitişiyle egzotik bir limonata."
+          }
         },
         {
           "id": "lemonade-aloe-lychee",
@@ -2051,7 +2063,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Лёгкий и нежный лимонад с деликатной фруктовой сладостью, цветочными нотками и освежающей кислинкой.",
+            "en": "A light, delicate lemonade with subtle fruity sweetness, floral notes and a refreshing tartness.",
+            "ka": "მსუბუქი და ნაზი ლიმონათი დახვეწილი ხილის სიტკბოთი, ყვავილოვანი ნოტებით და გამაგრილებელი სიმჟავით.",
+            "tr": "İnce meyvemsi tatlılık, çiçeksi notalar ve ferahlatıcı bir ekşilikle hafif ve narin bir limonata."
+          }
         },
         {
           "id": "lemonade-violet-berry",
@@ -2092,7 +2110,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Насыщенный ягодно-цветочный лимонад с бархатистым вкусом ежевики, нежным ароматом фиалки и лёгкой терпкостью.",
+            "en": "A rich berry-floral lemonade with the velvety taste of blackberry, a delicate violet aroma and a light astringency.",
+            "ka": "მდიდარი კენკროვან-ყვავილოვანი ლიმონათი მაყვლის ხავერდოვანი გემოთი, იის ნაზი არომატით და მსუბუქი სიმწკლარტით.",
+            "tr": "Böğürtlenin kadifemsi tadı, menekşenin narin aroması ve hafif buruklukla yoğun, meyveli-çiçeksi bir limonata."
+          }
         },
         {
           "id": "lemonade-raspberry-lime",
@@ -2133,7 +2157,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Яркий малиновый лимонад с бодрящей кислинкой лайма и приятным ягодным послевкусием.",
+            "en": "A bright raspberry lemonade with the invigorating tartness of lime and a pleasant berry finish.",
+            "ka": "ნათელი ჟოლოს ლიმონათი ლაიმის გამამხნევებელი სიმჟავით და სასიამოვნო კენკროვანი შემდგომი გემოთი.",
+            "tr": "Misket limonunun canlandırıcı ekşiliği ve hoş meyvemsi bitişiyle canlı bir ahududu limonatası."
+          }
         },
         {
           "id": "lemonade-green-paradise",
@@ -2174,7 +2204,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Освежающий фруктовый лимонад с нежной сладостью груши, сочным киви и лёгкими яблочными нотками.",
+            "en": "A refreshing fruity lemonade with the gentle sweetness of pear, juicy kiwi and light apple notes.",
+            "ka": "გამაგრილებელი ხილის ლიმონათი მსხლის ნაზი სიტკბოთი, წვნიანი კივით და ვაშლის მსუბუქი ნოტებით.",
+            "tr": "Armudun yumuşak tatlılığı, sulu kivi ve hafif elma notalarıyla ferahlatıcı meyveli bir limonata."
+          }
         },
         {
           "id": "lemonade-citrus-lemonade",
@@ -2215,7 +2251,13 @@
             "price": null
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Бодрящий цитрусовый лимонад с сочной сладостью, благородной горчинкой грейпфрута и освежающей кислинкой.",
+            "en": "An invigorating citrus lemonade with juicy sweetness, the fine bitterness of grapefruit and a refreshing tartness.",
+            "ka": "გამამხნევებელი ციტრუსის ლიმონათი წვნიანი სიტკბოთი, გრეიპფრუტის კეთილშობილი სიმწარით და გამაგრილებელი სიმჟავით.",
+            "tr": "Sulu tatlılık, greyfurtun asil acılığı ve ferahlatıcı ekşilikle canlandırıcı bir narenciye limonatası."
+          }
         }
       ],
       "isNew": true
@@ -2867,7 +2909,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Согревающий чай с яркой кислинкой облепихи, сладостью апельсина и лёгкой чайной терпкостью.",
+            "en": "A warming tea with the bright tartness of sea buckthorn, the sweetness of orange and a light tea astringency.",
+            "ka": "გამათბობელი ჩაი ქაცვის ნათელი სიმჟავით, ფორთოხლის სიტკბოთი და ჩაის მსუბუქი სიმწკლარტით.",
+            "tr": "Deniz iğdesinin canlı ekşiliği, portakalın tatlılığı ve hafif çay burukluğuyla ısıtan bir çay."
+          }
         },
         {
           "id": "tea-tropical",
@@ -2893,7 +2941,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Насыщенный тропический вкус с сочным манго, яркой кислинкой маракуйи и нежными травянистыми нотками зелёного чая.",
+            "en": "A rich tropical taste with juicy mango, the bright tartness of passion fruit and delicate herbal notes of green tea.",
+            "ka": "მდიდარი ტროპიკული გემო წვნიანი მანგოთი, მარაკუიას ნათელი სიმჟავით და მწვანე ჩაის ნაზი ბალახოვანი ნოტებით.",
+            "tr": "Sulu mango, çarkıfelek meyvesinin canlı ekşiliği ve yeşil çayın narin bitkisel notalarıyla yoğun tropikal bir tat."
+          }
         },
         {
           "id": "tea-sour-berry",
@@ -2919,7 +2973,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Выразительный ягодный чай с насыщенной кислинкой клюквы, терпкостью граната и цветочными нотками гибискуса.",
+            "en": "An expressive berry tea with the rich tartness of cranberry, the astringency of pomegranate and floral notes of hibiscus.",
+            "ka": "გამოკვეთილი კენკროვანი ჩაი შტოშის მდიდარი სიმჟავით, ბროწეულის სიმწკლარტით და ჰიბისკუსის ყვავილოვანი ნოტებით.",
+            "tr": "Kızılcığın yoğun ekşiliği, narın burukluğu ve hibiskusun çiçeksi notalarıyla etkileyici meyveli bir çay."
+          }
         },
         {
           "id": "tea-lychee-and-pear",
@@ -2945,7 +3005,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Нежный фруктово-цветочный чай с мягкой сладостью груши, экзотическим вкусом личи и тонким ароматом жасмина.",
+            "en": "A delicate fruity-floral tea with the soft sweetness of pear, the exotic taste of lychee and a subtle jasmine aroma.",
+            "ka": "ნაზი ხილოვან-ყვავილოვანი ჩაი მსხლის რბილი სიტკბოთი, ლიჩის ეგზოტიკური გემოთი და ჟასმინის დახვეწილი არომატით.",
+            "tr": "Armudun yumuşak tatlılığı, liçinin egzotik tadı ve yaseminin ince aromasıyla narin, meyveli-çiçeksi bir çay."
+          }
         },
         {
           "id": "tea-strawberry-and-raspberry",
@@ -2971,7 +3037,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Ароматный ягодный чай с насыщенным вкусом клубники, лёгкой малиновой кислинкой и мягким ореховым послевкусием.",
+            "en": "A fragrant berry tea with a rich strawberry flavour, light raspberry tartness and a soft nutty finish.",
+            "ka": "არომატული კენკროვანი ჩაი მარწყვის მდიდარი გემოთი, ჟოლოს მსუბუქი სიმჟავით და რბილი თხილისებრი შემდგომი გემოთი.",
+            "tr": "Yoğun çilek tadı, hafif ahududu ekşiliği ve yumuşak kuruyemişli bitişiyle mis kokulu meyveli bir çay."
+          }
         },
         {
           "id": "tea-citrus-mix",
@@ -2997,7 +3069,13 @@
             "price": 18
           },
           "photo": "",
-          "hidden": false
+          "hidden": false,
+          "tagline": {
+            "ru": "Яркий цитрусовый чай с приятной сладостью апельсина, благородной горчинкой грейпфрута и изысканным ароматом бергамота.",
+            "en": "A bright citrus tea with the pleasant sweetness of orange, the fine bitterness of grapefruit and an exquisite bergamot aroma.",
+            "ka": "ნათელი ციტრუსის ჩაი ფორთოხლის სასიამოვნო სიტკბოთი, გრეიპფრუტის კეთილშობილი სიმწარით და ბერგამოტის დახვეწილი არომატით.",
+            "tr": "Portakalın hoş tatlılığı, greyfurtun asil acılığı ve bergamotun zarif aromasıyla canlı bir narenciye çayı."
+          }
         }
       ],
       "isNew": true
