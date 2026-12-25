@@ -935,12 +935,12 @@
       "icon": "shot",
       "items": [
         {
-          "id": "shot-raspberry-scandal",
+          "id": "shot-fruity-herbal-mix",
           "name": {
-            "ru": "Малиновый скандал",
-            "en": "Raspberry Scandal",
-            "ka": "ჟოლოს სკანდალი",
-            "tr": "Ahududu Skandalı",
+            "ru": "Фруктово-травяной микс",
+            "en": "Fruity Herbal Mix",
+            "ka": "ხილისა და ბალახების მიქსი",
+            "tr": "Meyveli ve Bitkisel Miks",
             "auto": ""
           },
           "desc": {
@@ -959,12 +959,12 @@
           "hidden": false
         },
         {
-          "id": "shot-movie-and-credits",
+          "id": "shot-citrus-mix",
           "name": {
-            "ru": "Кино и титры",
-            "en": "Movie & Credits",
-            "ka": "კინო და ტიტრები",
-            "tr": "Film ve Jenerik",
+            "ru": "Цитрусовый микс",
+            "en": "Citrus Mix",
+            "ka": "ციტრუსის მიქსი",
+            "tr": "Narenciye Miksi",
             "auto": ""
           },
           "desc": {
@@ -983,12 +983,12 @@
           "hidden": false
         },
         {
-          "id": "shot-cold-flirt",
+          "id": "shot-sour-fruit-mix",
           "name": {
-            "ru": "Холодный флирт",
-            "en": "Cold Flirt",
-            "ka": "ცივი ფლირტი",
-            "tr": "Soğuk Flört",
+            "ru": "Кисло-фруктовый микс",
+            "en": "Sour Fruit Mix",
+            "ka": "მჟავე ხილის მიქსი",
+            "tr": "Ekşi Meyve Miksi",
             "auto": ""
           },
           "desc": {
@@ -1007,12 +1007,12 @@
           "hidden": false
         },
         {
-          "id": "shot-berry-detective",
+          "id": "shot-dessert-mix",
           "name": {
-            "ru": "Ягодный детектив",
-            "en": "Berry Detective",
-            "ka": "კენკრის დეტექტივი",
-            "tr": "Meyveli Dedektif",
+            "ru": "Десертный микс",
+            "en": "Dessert Mix",
+            "ka": "დესერტის მიქსი",
+            "tr": "Tatlı Miksi",
             "auto": ""
           },
           "desc": {
@@ -1031,12 +1031,12 @@
           "hidden": false
         },
         {
-          "id": "shot-too-tasty-for-you",
+          "id": "shot-tropical-mix",
           "name": {
-            "ru": "Слишком вкусный для тебя",
-            "en": "Too Tasty for You",
-            "ka": "შენთვის ზედმეტად გემრიელი",
-            "tr": "Sana Fazla Lezzetli",
+            "ru": "Тропический микс",
+            "en": "Tropical Mix",
+            "ka": "ტროპიკული მიქსი",
+            "tr": "Tropikal Miks",
             "auto": ""
           },
           "desc": {
@@ -1055,12 +1055,84 @@
           "hidden": false
         },
         {
-          "id": "shot-bali-heat",
+          "id": "shot-spicy-citrus",
           "name": {
-            "ru": "Жара на Бали",
-            "en": "Bali Heat",
-            "ka": "სიცხე ბალიზე",
-            "tr": "Bali Sıcağı",
+            "ru": "Пряный цитрус",
+            "en": "Spiced Citrus",
+            "ka": "სანელებლიანი ციტრუსი",
+            "tr": "Baharatlı Narenciye",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": "",
+            "auto": ""
+          },
+          "price": 6,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "shot-spicy-fruits",
+          "name": {
+            "ru": "Пряные фрукты",
+            "en": "Spiced Fruits",
+            "ka": "სანელებლიანი ხილი",
+            "tr": "Baharatlı Meyveler",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": "",
+            "auto": ""
+          },
+          "price": 6,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "shot-raspberry-pineapple",
+          "name": {
+            "ru": "Малина-ананас",
+            "en": "Raspberry Pineapple",
+            "ka": "ჟოლო-ანანასი",
+            "tr": "Ahududu Ananas",
+            "auto": ""
+          },
+          "desc": {
+            "ru": "",
+            "en": "",
+            "ka": "",
+            "tr": "",
+            "auto": ""
+          },
+          "price": 6,
+          "priceFrom": false,
+          "amount": null,
+          "unit": null,
+          "variants": [],
+          "photo": "",
+          "hidden": false
+        },
+        {
+          "id": "shot-aperol",
+          "name": {
+            "ru": "Апероль",
+            "en": "Aperol",
+            "ka": "აპეროლი",
+            "tr": "Aperol",
             "auto": ""
           },
           "desc": {
